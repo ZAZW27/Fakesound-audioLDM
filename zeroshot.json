@@ -1,0 +1,3891 @@
+{
+  "audios": [
+    {
+      "audio_id": "Recording (1)_part_003_6.302_7.804",
+      "label": 1,
+      "onset_offset": "6.302_7.804",
+      "filepath": "fake/zeroshot/Recording (1)_part_003_6.302_7.804.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_003",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_003.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_004_0.199_9.33",
+      "label": 1,
+      "onset_offset": "0.199_9.33",
+      "filepath": "fake/zeroshot/Recording (1)_part_004_0.199_9.33.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_004.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_004",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_004.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_004.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_005_2.501_9.693",
+      "label": 1,
+      "onset_offset": "2.501_9.693",
+      "filepath": "fake/zeroshot/Recording (1)_part_005_2.501_9.693.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_005",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_005.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_008_5.608_8.843",
+      "label": 1,
+      "onset_offset": "5.608_8.843",
+      "filepath": "fake/zeroshot/Recording (1)_part_008_5.608_8.843.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_008",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_008.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_010_0.049_7.679",
+      "label": 1,
+      "onset_offset": "0.049_7.679",
+      "filepath": "fake/zeroshot/Recording (1)_part_010_0.049_7.679.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_010",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_010.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_014_3.079_6.617",
+      "label": 1,
+      "onset_offset": "3.079_6.617",
+      "filepath": "fake/zeroshot/Recording (1)_part_014_3.079_6.617.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_014",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_014.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_018_4.005_9.721",
+      "label": 1,
+      "onset_offset": "4.005_9.721",
+      "filepath": "fake/zeroshot/Recording (1)_part_018_4.005_9.721.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_018.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_018",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_018.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_018.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_024_3.132_9.62",
+      "label": 1,
+      "onset_offset": "3.132_9.62",
+      "filepath": "fake/zeroshot/Recording (1)_part_024_3.132_9.62.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_024.wav"
+    },{
+      "audio_id": "Recording (1)_part_024",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_024.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_025_2.413_5.303",
+      "label": 1,
+      "onset_offset": "2.413_5.303",
+      "filepath": "fake/zeroshot/Recording (1)_part_025_2.413_5.303.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_025.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_025",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_025.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_025.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_030_6.252_6.8",
+      "label": 1,
+      "onset_offset": "6.252_6.8",
+      "filepath": "fake/zeroshot/Recording (1)_part_030_6.252_6.8.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_030",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_030.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_031_3.058_5.05",
+      "label": 1,
+      "onset_offset": "3.058_5.05",
+      "filepath": "fake/zeroshot/Recording (1)_part_031_3.058_5.05.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_031",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_031.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_032_1.131_7.287",
+      "label": 1,
+      "onset_offset": "1.131_7.287",
+      "filepath": "fake/zeroshot/Recording (1)_part_032_1.131_7.287.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_032.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_032",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_032.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_032.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_035_5.325_9.69",
+      "label": 1,
+      "onset_offset": "5.325_9.69",
+      "filepath": "fake/zeroshot/Recording (1)_part_035_5.325_9.69.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_035.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_035",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_035.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_035.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_036_0.689_5.324",
+      "label": 1,
+      "onset_offset": "0.689_5.324",
+      "filepath": "fake/zeroshot/Recording (1)_part_036_0.689_5.324.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_036.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_036",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_036.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_036.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_044_0.886_1.864",
+      "label": 1,
+      "onset_offset": "0.886_1.864",
+      "filepath": "fake/zeroshot/Recording (1)_part_044_0.886_1.864.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_044.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_044",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_044.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_044.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_048_0.339_0.96",
+      "label": 1,
+      "onset_offset": "0.339_0.96",
+      "filepath": "fake/zeroshot/Recording (1)_part_048_0.339_0.96.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_048.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_048",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_048.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_048.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_049_6.338_7.507",
+      "label": 1,
+      "onset_offset": "6.338_7.507",
+      "filepath": "fake/zeroshot/Recording (1)_part_049_6.338_7.507.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_049.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_049",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_049.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_049.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_050_1.728_2.287",
+      "label": 1,
+      "onset_offset": "1.728_2.287",
+      "filepath": "fake/zeroshot/Recording (1)_part_050_1.728_2.287.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_050.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_050",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_050.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_050.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_053_0.563_5.566",
+      "label": 1,
+      "onset_offset": "0.563_5.566",
+      "filepath": "fake/zeroshot/Recording (1)_part_053_0.563_5.566.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_053.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_053",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_053.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_053.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_002_0.459_4.735",
+      "label": 1,
+      "onset_offset": "0.459_4.735",
+      "filepath": "fake/zeroshot/Recording (10)_part_002_0.459_4.735.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_002",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (10)_part_002.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_008_8.338_9.078",
+      "label": 1,
+      "onset_offset": "8.338_9.078",
+      "filepath": "fake/zeroshot/Recording (10)_part_008_8.338_9.078.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_008",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (10)_part_008.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_014_8.295_9.619",
+      "label": 1,
+      "onset_offset": "8.295_9.619",
+      "filepath": "fake/zeroshot/Recording (10)_part_014_8.295_9.619.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_014",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (10)_part_014.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_019_2.006_6.647",
+      "label": 1,
+      "onset_offset": "2.006_6.647",
+      "filepath": "fake/zeroshot/Recording (10)_part_019_2.006_6.647.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_019.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_019",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (10)_part_019.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_019.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_021_0.916_2.091",
+      "label": 1,
+      "onset_offset": "0.916_2.091",
+      "filepath": "fake/zeroshot/Recording (10)_part_021_0.916_2.091.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_021",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (10)_part_021.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_024_0.209_8.531",
+      "label": 1,
+      "onset_offset": "0.209_8.531",
+      "filepath": "fake/zeroshot/Recording (10)_part_024_0.209_8.531.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_024",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (10)_part_024.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_027_0.525_7.047",
+      "label": 1,
+      "onset_offset": "0.525_7.047",
+      "filepath": "fake/zeroshot/Recording (10)_part_027_0.525_7.047.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_027.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_027",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (10)_part_027.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_027.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_031_0.981_5.864",
+      "label": 1,
+      "onset_offset": "0.981_5.864",
+      "filepath": "fake/zeroshot/Recording (10)_part_031_0.981_5.864.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_031",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (10)_part_031.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_008_3.836_4.362",
+      "label": 1,
+      "onset_offset": "3.836_4.362",
+      "filepath": "fake/zeroshot/Recording (19)_part_008_3.836_4.362.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_008",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (19)_part_008.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_010_2.387_6.955",
+      "label": 1,
+      "onset_offset": "2.387_6.955",
+      "filepath": "fake/zeroshot/Recording (19)_part_010_2.387_6.955.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_010",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (19)_part_010.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_020_1.471_6.614",
+      "label": 1,
+      "onset_offset": "1.471_6.614",
+      "filepath": "fake/zeroshot/Recording (19)_part_020_1.471_6.614.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_020",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (19)_part_020.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_022_0.817_9.365",
+      "label": 1,
+      "onset_offset": "0.817_9.365",
+      "filepath": "fake/zeroshot/Recording (19)_part_022_0.817_9.365.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_022",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (19)_part_022.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_024_0.851_7.276",
+      "label": 1,
+      "onset_offset": "0.851_7.276",
+      "filepath": "fake/zeroshot/Recording (19)_part_024_0.851_7.276.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_024",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (19)_part_024.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_030_5.728_9.948",
+      "label": 1,
+      "onset_offset": "5.728_9.948",
+      "filepath": "fake/zeroshot/Recording (19)_part_030_5.728_9.948.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_030",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (19)_part_030.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_031_1.955_7.668",
+      "label": 1,
+      "onset_offset": "1.955_7.668",
+      "filepath": "fake/zeroshot/Recording (19)_part_031_1.955_7.668.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_031",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (19)_part_031.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_001_0.261_8.057",
+      "label": 1,
+      "onset_offset": "0.261_8.057",
+      "filepath": "fake/zeroshot/Recording (2)_part_001_0.261_8.057.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_001.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_001",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_001.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_001.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_003_2.415_7.765",
+      "label": 1,
+      "onset_offset": "2.415_7.765",
+      "filepath": "fake/zeroshot/Recording (2)_part_003_2.415_7.765.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_003",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_003.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_004_0.352_9.584",
+      "label": 1,
+      "onset_offset": "0.352_9.584",
+      "filepath": "fake/zeroshot/Recording (2)_part_004_0.352_9.584.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_004.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_004",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_004.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_004.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_005_2.051_8.839",
+      "label": 1,
+      "onset_offset": "2.051_8.839",
+      "filepath": "fake/zeroshot/Recording (2)_part_005_2.051_8.839.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_005",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_005.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_007_6.236_7.533",
+      "label": 1,
+      "onset_offset": "6.236_7.533",
+      "filepath": "fake/zeroshot/Recording (2)_part_007_6.236_7.533.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_007.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_007",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_007.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_007.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_011_2.167_7.934",
+      "label": 1,
+      "onset_offset": "2.167_7.934",
+      "filepath": "fake/zeroshot/Recording (2)_part_011_2.167_7.934.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_011",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_011.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_012_1.696_9.65",
+      "label": 1,
+      "onset_offset": "1.696_9.65",
+      "filepath": "fake/zeroshot/Recording (2)_part_012_1.696_9.65.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_012",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_012.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_020_0.027_4.133",
+      "label": 1,
+      "onset_offset": "0.027_4.133",
+      "filepath": "fake/zeroshot/Recording (2)_part_020_0.027_4.133.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_020",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_020.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_025_6.818_9.679",
+      "label": 1,
+      "onset_offset": "6.818_9.679",
+      "filepath": "fake/zeroshot/Recording (2)_part_025_6.818_9.679.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_025.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_025",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_025.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_025.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_028_0.357_8.211",
+      "label": 1,
+      "onset_offset": "0.357_8.211",
+      "filepath": "fake/zeroshot/Recording (2)_part_028_0.357_8.211.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_028.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_028",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_028.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_028.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_029_1.564_9.324",
+      "label": 1,
+      "onset_offset": "1.564_9.324",
+      "filepath": "fake/zeroshot/Recording (2)_part_029_1.564_9.324.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_029.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_029",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_029.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_029.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_030_3.514_5.594",
+      "label": 1,
+      "onset_offset": "3.514_5.594",
+      "filepath": "fake/zeroshot/Recording (2)_part_030_3.514_5.594.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_030",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_030.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_031_7.532_8.625",
+      "label": 1,
+      "onset_offset": "7.532_8.625",
+      "filepath": "fake/zeroshot/Recording (2)_part_031_7.532_8.625.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_031",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_031.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_032_2.829_9.912",
+      "label": 1,
+      "onset_offset": "2.829_9.912",
+      "filepath": "fake/zeroshot/Recording (2)_part_032_2.829_9.912.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_032.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_032",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_032.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_032.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_033_0.466_9.583",
+      "label": 1,
+      "onset_offset": "0.466_9.583",
+      "filepath": "fake/zeroshot/Recording (2)_part_033_0.466_9.583.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_033.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_033",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_033.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_033.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_037_0.91_3.975",
+      "label": 1,
+      "onset_offset": "0.91_3.975",
+      "filepath": "fake/zeroshot/Recording (2)_part_037_0.91_3.975.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_037.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_037",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_037.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_037.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_039_2.916_9.897",
+      "label": 1,
+      "onset_offset": "2.916_9.897",
+      "filepath": "fake/zeroshot/Recording (2)_part_039_2.916_9.897.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_039.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_039",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_039.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_039.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_040_5.86_9.617",
+      "label": 1,
+      "onset_offset": "5.86_9.617",
+      "filepath": "fake/zeroshot/Recording (2)_part_040_5.86_9.617.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_040.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_040",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_040.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_040.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_042_3.914_8.86",
+      "label": 1,
+      "onset_offset": "3.914_8.86",
+      "filepath": "fake/zeroshot/Recording (2)_part_042_3.914_8.86.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_042.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_042",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_042.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_042.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_043_0.451_7.348",
+      "label": 1,
+      "onset_offset": "0.451_7.348",
+      "filepath": "fake/zeroshot/Recording (2)_part_043_0.451_7.348.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_043.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_043",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_043.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_043.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_002_1.085_5.553",
+      "label": 1,
+      "onset_offset": "1.085_5.553",
+      "filepath": "fake/zeroshot/Recording (20)_part_002_1.085_5.553.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_002",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (20)_part_002.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_039_2.252_9.33",
+      "label": 1,
+      "onset_offset": "2.252_9.33",
+      "filepath": "fake/zeroshot/Recording (1)_part_039_2.252_9.33.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_039.wav"
+    },
+    {
+      "audio_id": "Recording (1)_part_039",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (1)_part_039.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (1)_part_039.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_033_4.163_6.442",
+      "label": 1,
+      "onset_offset": "4.163_6.442",
+      "filepath": "fake/zeroshot/Recording (10)_part_033_4.163_6.442.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_033.wav"
+    },
+    {
+      "audio_id": "Recording (10)_part_033",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (10)_part_033.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (10)_part_033.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_026_3.751_6.79",
+      "label": 1,
+      "onset_offset": "3.751_6.79",
+      "filepath": "fake/zeroshot/Recording (13)_part_026_3.751_6.79.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_026.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_026",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_026.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_026.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_009_0.903_6.213",
+      "label": 1,
+      "onset_offset": "0.903_6.213",
+      "filepath": "fake/zeroshot/Recording (15)_part_009_0.903_6.213.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_009",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_009.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_015_2.585_9.776",
+      "label": 1,
+      "onset_offset": "2.585_9.776",
+      "filepath": "fake/zeroshot/Recording (16)_part_015_2.585_9.776.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_015.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_015",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (16)_part_015.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_015.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_020_2.108_4.122",
+      "label": 1,
+      "onset_offset": "2.108_4.122",
+      "filepath": "fake/zeroshot/Recording (17)_part_020_2.108_4.122.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_020",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_020.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_006_2.69_8.977",
+      "label": 1,
+      "onset_offset": "2.69_8.977",
+      "filepath": "fake/zeroshot/Recording (19)_part_006_2.69_8.977.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_006",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (19)_part_006.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_014_0.141_9.486",
+      "label": 1,
+      "onset_offset": "0.141_9.486",
+      "filepath": "fake/zeroshot/Recording (2)_part_014_0.141_9.486.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (2)_part_014",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (2)_part_014.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (2)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_003_3.977_8.767",
+      "label": 1,
+      "onset_offset": "3.977_8.767",
+      "filepath": "fake/zeroshot/Recording (20)_part_003_3.977_8.767.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_003",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (20)_part_003.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_009_0.226_8.273",
+      "label": 1,
+      "onset_offset": "0.226_8.273",
+      "filepath": "fake/zeroshot/Recording (3)_part_009_0.226_8.273.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_009",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_009.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_011_0.652_9.217",
+      "label": 1,
+      "onset_offset": "0.652_9.217",
+      "filepath": "fake/zeroshot/Recording (4)_part_011_0.652_9.217.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_011",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (4)_part_011.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_035_1.051_3.291",
+      "label": 1,
+      "onset_offset": "1.051_3.291",
+      "filepath": "fake/zeroshot/Recording (5)_part_035_1.051_3.291.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_035.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_035",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (5)_part_035.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_035.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_019_0.649_9.958",
+      "label": 1,
+      "onset_offset": "0.649_9.958",
+      "filepath": "fake/zeroshot/Recording (7)_part_019_0.649_9.958.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_019.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_019",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (7)_part_019.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_019.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_010_1.144_5.308",
+      "label": 1,
+      "onset_offset": "1.144_5.308",
+      "filepath": "fake/zeroshot/Recording (3)_part_010_1.144_5.308.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_010",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_010.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_011_4.149_8.857",
+      "label": 1,
+      "onset_offset": "4.149_8.857",
+      "filepath": "fake/zeroshot/Recording (3)_part_011_4.149_8.857.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_011",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_011.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_013_0.355_3.689",
+      "label": 1,
+      "onset_offset": "0.355_3.689",
+      "filepath": "fake/zeroshot/Recording (3)_part_013_0.355_3.689.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_013.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_013",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_013.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_013.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_018_1.692_8.817",
+      "label": 1,
+      "onset_offset": "1.692_8.817",
+      "filepath": "fake/zeroshot/Recording (3)_part_018_1.692_8.817.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_018.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_018",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_018.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_018.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_023_0.875_8.797",
+      "label": 1,
+      "onset_offset": "0.875_8.797",
+      "filepath": "fake/zeroshot/Recording (3)_part_023_0.875_8.797.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_023",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_023.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_024_0.001_5.291",
+      "label": 1,
+      "onset_offset": "0.001_5.291",
+      "filepath": "fake/zeroshot/Recording (3)_part_024_0.001_5.291.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_024",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_024.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_025_4.798_6.522",
+      "label": 1,
+      "onset_offset": "4.798_6.522",
+      "filepath": "fake/zeroshot/Recording (3)_part_025_4.798_6.522.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_025.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_025",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_025.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_025.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_030_0.335_8.776",
+      "label": 1,
+      "onset_offset": "0.335_8.776",
+      "filepath": "fake/zeroshot/Recording (3)_part_030_0.335_8.776.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_030",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_030.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_033_1.874_6.493",
+      "label": 1,
+      "onset_offset": "1.874_6.493",
+      "filepath": "fake/zeroshot/Recording (3)_part_033_1.874_6.493.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_033.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_033",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_033.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_033.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_037_2.113_8.704",
+      "label": 1,
+      "onset_offset": "2.113_8.704",
+      "filepath": "fake/zeroshot/Recording (3)_part_037_2.113_8.704.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_037.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_037",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_037.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_037.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_038_3.441_8.5",
+      "label": 1,
+      "onset_offset": "3.441_8.5",
+      "filepath": "fake/zeroshot/Recording (3)_part_038_3.441_8.5.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_038.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_038",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_038.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_038.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_046_0.212_5.062",
+      "label": 1,
+      "onset_offset": "0.212_5.062",
+      "filepath": "fake/zeroshot/Recording (3)_part_046_0.212_5.062.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_046.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_046",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_046.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_046.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_007_5.559_6.624",
+      "label": 1,
+      "onset_offset": "5.559_6.624",
+      "filepath": "fake/zeroshot/Recording (4)_part_007_5.559_6.624.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_007.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_007",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (4)_part_007.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_007.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_009_1.211_6.525",
+      "label": 1,
+      "onset_offset": "1.211_6.525",
+      "filepath": "fake/zeroshot/Recording (4)_part_009_1.211_6.525.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_009",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (4)_part_009.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_036_0.281_2.399",
+      "label": 1,
+      "onset_offset": "0.281_2.399",
+      "filepath": "fake/zeroshot/Recording (5)_part_036_0.281_2.399.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_036.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_036",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (5)_part_036.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_036.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_005_3.099_9.318",
+      "label": 1,
+      "onset_offset": "3.099_9.318",
+      "filepath": "fake/zeroshot/Recording (6)_part_005_3.099_9.318.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_005",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (6)_part_005.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_006_0.867_9.271",
+      "label": 1,
+      "onset_offset": "0.867_9.271",
+      "filepath": "fake/zeroshot/Recording (6)_part_006_0.867_9.271.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_006",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (6)_part_006.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_008_7.375_9.91",
+      "label": 1,
+      "onset_offset": "7.375_9.91",
+      "filepath": "fake/zeroshot/Recording (6)_part_008_7.375_9.91.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_008",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (6)_part_008.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_010_2.632_5.852",
+      "label": 1,
+      "onset_offset": "2.632_5.852",
+      "filepath": "fake/zeroshot/Recording (6)_part_010_2.632_5.852.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_010",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (6)_part_010.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_012_1.916_8.423",
+      "label": 1,
+      "onset_offset": "1.916_8.423",
+      "filepath": "fake/zeroshot/Recording (6)_part_012_1.916_8.423.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_012",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (6)_part_012.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_016_5.464_7.967",
+      "label": 1,
+      "onset_offset": "5.464_7.967",
+      "filepath": "fake/zeroshot/Recording (6)_part_016_5.464_7.967.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_016.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_016",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (6)_part_016.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_016.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_017_4.004_5.89",
+      "label": 1,
+      "onset_offset": "4.004_5.89",
+      "filepath": "fake/zeroshot/Recording (6)_part_017_4.004_5.89.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_017",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (6)_part_017.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_027_3.811_5.874",
+      "label": 1,
+      "onset_offset": "3.811_5.874",
+      "filepath": "fake/zeroshot/Recording (6)_part_027_3.811_5.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_027.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_027",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (6)_part_027.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_027.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_029_6.729_8.284",
+      "label": 1,
+      "onset_offset": "6.729_8.284",
+      "filepath": "fake/zeroshot/Recording (6)_part_029_6.729_8.284.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_029.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_029",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (6)_part_029.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_029.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_033_4.169_8.469",
+      "label": 1,
+      "onset_offset": "4.169_8.469",
+      "filepath": "fake/zeroshot/Recording (6)_part_033_4.169_8.469.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_033.wav"
+    },
+    {
+      "audio_id": "Recording (6)_part_033",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (6)_part_033.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (6)_part_033.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_008_0.385_6.943",
+      "label": 1,
+      "onset_offset": "0.385_6.943",
+      "filepath": "fake/zeroshot/Recording (7)_part_008_0.385_6.943.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_008",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (7)_part_008.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_016_4.936_6.556",
+      "label": 1,
+      "onset_offset": "4.936_6.556",
+      "filepath": "fake/zeroshot/Recording (7)_part_016_4.936_6.556.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_016.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_016",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (7)_part_016.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_016.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_017_0.174_4.961",
+      "label": 1,
+      "onset_offset": "0.174_4.961",
+      "filepath": "fake/zeroshot/Recording (7)_part_017_0.174_4.961.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_017",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (7)_part_017.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_028_0.975_9.845",
+      "label": 1,
+      "onset_offset": "0.975_9.845",
+      "filepath": "fake/zeroshot/Recording (13)_part_028_0.975_9.845.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_028.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_028",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_028.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_028.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_031_0.422_9.867",
+      "label": 1,
+      "onset_offset": "0.422_9.867",
+      "filepath": "fake/zeroshot/Recording (13)_part_031_0.422_9.867.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_031",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_031.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_004_1.089_2.988",
+      "label": 1,
+      "onset_offset": "1.089_2.988",
+      "filepath": "fake/zeroshot/Recording (14)_part_004_1.089_2.988.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_004.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_004",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (14)_part_004.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_004.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_006_5.868_9.717",
+      "label": 1,
+      "onset_offset": "5.868_9.717",
+      "filepath": "fake/zeroshot/Recording (14)_part_006_5.868_9.717.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_006",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (14)_part_006.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_009_2.703_6.874",
+      "label": 1,
+      "onset_offset": "2.703_6.874",
+      "filepath": "fake/zeroshot/Recording (14)_part_009_2.703_6.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_009",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (14)_part_009.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_010_1.456_4.543",
+      "label": 1,
+      "onset_offset": "1.456_4.543",
+      "filepath": "fake/zeroshot/Recording (14)_part_010_1.456_4.543.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_010",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (14)_part_010.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_012_0.281_2.399",
+      "label": 1,
+      "onset_offset": "0.281_2.399",
+      "filepath": "fake/zeroshot/Recording (14)_part_012_0.281_2.399.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_012",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (14)_part_012.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_014_3.099_9.318",
+      "label": 1,
+      "onset_offset": "3.099_9.318",
+      "filepath": "fake/zeroshot/Recording (14)_part_014_3.099_9.318.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_014",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (14)_part_014.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_020_0.867_9.271",
+      "label": 1,
+      "onset_offset": "0.867_9.271",
+      "filepath": "fake/zeroshot/Recording (14)_part_020_0.867_9.271.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_020",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (14)_part_020.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_024_7.375_9.91",
+      "label": 1,
+      "onset_offset": "7.375_9.91",
+      "filepath": "fake/zeroshot/Recording (14)_part_024_7.375_9.91.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_024",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (14)_part_024.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_026_2.632_5.852",
+      "label": 1,
+      "onset_offset": "2.632_5.852",
+      "filepath": "fake/zeroshot/Recording (14)_part_026_2.632_5.852.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_026.wav"
+    },
+    {
+      "audio_id": "Recording (14)_part_026",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (14)_part_026.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (14)_part_026.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_002_1.916_8.423",
+      "label": 1,
+      "onset_offset": "1.916_8.423",
+      "filepath": "fake/zeroshot/Recording (15)_part_002_1.916_8.423.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_002",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_002.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_007_5.464_7.967",
+      "label": 1,
+      "onset_offset": "5.464_7.967",
+      "filepath": "fake/zeroshot/Recording (15)_part_007_5.464_7.967.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_007.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_007",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_007.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_007.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_011_4.004_5.89",
+      "label": 1,
+      "onset_offset": "4.004_5.89",
+      "filepath": "fake/zeroshot/Recording (15)_part_011_4.004_5.89.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_011",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_011.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_012_3.811_5.874",
+      "label": 1,
+      "onset_offset": "3.811_5.874",
+      "filepath": "fake/zeroshot/Recording (15)_part_012_3.811_5.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_012",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_012.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_018_6.729_8.284",
+      "label": 1,
+      "onset_offset": "6.729_8.284",
+      "filepath": "fake/zeroshot/Recording (15)_part_018_6.729_8.284.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_018.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_018",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_018.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_018.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_021_4.169_8.469",
+      "label": 1,
+      "onset_offset": "4.169_8.469",
+      "filepath": "fake/zeroshot/Recording (15)_part_021_4.169_8.469.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_021",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_021.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_022_0.385_6.943",
+      "label": 1,
+      "onset_offset": "0.385_6.943",
+      "filepath": "fake/zeroshot/Recording (15)_part_022_0.385_6.943.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_022",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_022.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_023_4.936_6.556",
+      "label": 1,
+      "onset_offset": "4.936_6.556",
+      "filepath": "fake/zeroshot/Recording (15)_part_023_4.936_6.556.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_023",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_023.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_025_0.174_4.961",
+      "label": 1,
+      "onset_offset": "0.174_4.961",
+      "filepath": "fake/zeroshot/Recording (15)_part_025_0.174_4.961.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_025.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_025",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_025.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_025.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_026_0.975_9.845",
+      "label": 1,
+      "onset_offset": "0.975_9.845",
+      "filepath": "fake/zeroshot/Recording (15)_part_026_0.975_9.845.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_026.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_026",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_026.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_026.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_028_0.422_9.867",
+      "label": 1,
+      "onset_offset": "0.422_9.867",
+      "filepath": "fake/zeroshot/Recording (15)_part_028_0.422_9.867.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_028.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_028",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_028.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_028.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_030_1.089_2.988",
+      "label": 1,
+      "onset_offset": "1.089_2.988",
+      "filepath": "fake/zeroshot/Recording (15)_part_030_1.089_2.988.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_030",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_030.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_033_5.868_9.717",
+      "label": 1,
+      "onset_offset": "5.868_9.717",
+      "filepath": "fake/zeroshot/Recording (15)_part_033_5.868_9.717.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_033.wav"
+    },
+    {
+      "audio_id": "Recording (15)_part_033",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (15)_part_033.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (15)_part_033.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_002_2.703_6.874",
+      "label": 1,
+      "onset_offset": "2.703_6.874",
+      "filepath": "fake/zeroshot/Recording (16)_part_002_2.703_6.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_002",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (16)_part_002.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_003_1.456_4.543",
+      "label": 1,
+      "onset_offset": "1.456_4.543",
+      "filepath": "fake/zeroshot/Recording (16)_part_003_1.456_4.543.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_003",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (16)_part_003.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_008_0.281_2.399",
+      "label": 1,
+      "onset_offset": "0.281_2.399",
+      "filepath": "fake/zeroshot/Recording (16)_part_008_0.281_2.399.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_008",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (16)_part_008.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_021_3.099_9.318",
+      "label": 1,
+      "onset_offset": "3.099_9.318",
+      "filepath": "fake/zeroshot/Recording (17)_part_021_3.099_9.318.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_021",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_021.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_022_0.867_9.271",
+      "label": 1,
+      "onset_offset": "0.867_9.271",
+      "filepath": "fake/zeroshot/Recording (17)_part_022_0.867_9.271.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_022",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_022.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_024_7.375_9.91",
+      "label": 1,
+      "onset_offset": "7.375_9.91",
+      "filepath": "fake/zeroshot/Recording (17)_part_024_7.375_9.91.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_024",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_024.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_026_2.632_5.852",
+      "label": 1,
+      "onset_offset": "2.632_5.852",
+      "filepath": "fake/zeroshot/Recording (17)_part_026_2.632_5.852.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_026.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_026",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_026.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_026.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_027_1.916_8.423",
+      "label": 1,
+      "onset_offset": "1.916_8.423",
+      "filepath": "fake/zeroshot/Recording (17)_part_027_1.916_8.423.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_027.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_027",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_027.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_027.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_030_5.464_7.967",
+      "label": 1,
+      "onset_offset": "5.464_7.967",
+      "filepath": "fake/zeroshot/Recording (17)_part_030_5.464_7.967.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_030",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_030.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_006_4.004_5.89",
+      "label": 1,
+      "onset_offset": "4.004_5.89",
+      "filepath": "fake/zeroshot/Recording (18)_part_006_4.004_5.89.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_006",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (18)_part_006.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_009_3.811_5.874",
+      "label": 1,
+      "onset_offset": "3.811_5.874",
+      "filepath": "fake/zeroshot/Recording (18)_part_009_3.811_5.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_009",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (18)_part_009.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_011_6.729_8.284",
+      "label": 1,
+      "onset_offset": "6.729_8.284",
+      "filepath": "fake/zeroshot/Recording (18)_part_011_6.729_8.284.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_011",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (18)_part_011.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_019_4.169_8.469",
+      "label": 1,
+      "onset_offset": "4.169_8.469",
+      "filepath": "fake/zeroshot/Recording (18)_part_019_4.169_8.469.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_019.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_019",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (18)_part_019.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_019.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_020_0.385_6.943",
+      "label": 1,
+      "onset_offset": "0.385_6.943",
+      "filepath": "fake/zeroshot/Recording (18)_part_020_0.385_6.943.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_020",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (18)_part_020.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_023_4.936_6.556",
+      "label": 1,
+      "onset_offset": "4.936_6.556",
+      "filepath": "fake/zeroshot/Recording (18)_part_023_4.936_6.556.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_023",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (18)_part_023.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_024_0.174_4.961",
+      "label": 1,
+      "onset_offset": "0.174_4.961",
+      "filepath": "fake/zeroshot/Recording (18)_part_024_0.174_4.961.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_024",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (18)_part_024.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_026_0.975_9.845",
+      "label": 1,
+      "onset_offset": "0.975_9.845",
+      "filepath": "fake/zeroshot/Recording (18)_part_026_0.975_9.845.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_026.wav"
+    },
+    {
+      "audio_id": "Recording (18)_part_026",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (18)_part_026.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (18)_part_026.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_005_0.422_9.867",
+      "label": 1,
+      "onset_offset": "0.422_9.867",
+      "filepath": "fake/zeroshot/Recording (19)_part_005_0.422_9.867.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (19)_part_005",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (19)_part_005.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (19)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_003_1.089_2.988",
+      "label": 1,
+      "onset_offset": "1.089_2.988",
+      "filepath": "fake/zeroshot/Recording (11)_part_003_1.089_2.988.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_003",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (11)_part_003.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_010_5.868_9.717",
+      "label": 1,
+      "onset_offset": "5.868_9.717",
+      "filepath": "fake/zeroshot/Recording (11)_part_010_5.868_9.717.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_010",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (11)_part_010.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_013_2.703_6.874",
+      "label": 1,
+      "onset_offset": "2.703_6.874",
+      "filepath": "fake/zeroshot/Recording (11)_part_013_2.703_6.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_013.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_013",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (11)_part_013.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_013.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_016_1.456_4.543",
+      "label": 1,
+      "onset_offset": "1.456_4.543",
+      "filepath": "fake/zeroshot/Recording (11)_part_016_1.456_4.543.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_016.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_016",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (11)_part_016.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_016.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_017_0.281_2.399",
+      "label": 1,
+      "onset_offset": "0.281_2.399",
+      "filepath": "fake/zeroshot/Recording (11)_part_017_0.281_2.399.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_017",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (11)_part_017.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_031_3.099_9.318",
+      "label": 1,
+      "onset_offset": "3.099_9.318",
+      "filepath": "fake/zeroshot/Recording (11)_part_031_3.099_9.318.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_031",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (11)_part_031.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_032_0.867_9.271",
+      "label": 1,
+      "onset_offset": "0.867_9.271",
+      "filepath": "fake/zeroshot/Recording (11)_part_032_0.867_9.271.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_032.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_032",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (11)_part_032.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_032.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_033_7.375_9.91",
+      "label": 1,
+      "onset_offset": "7.375_9.91",
+      "filepath": "fake/zeroshot/Recording (11)_part_033_7.375_9.91.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_033.wav"
+    },
+    {
+      "audio_id": "Recording (11)_part_033",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (11)_part_033.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (11)_part_033.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_005_2.632_5.852",
+      "label": 1,
+      "onset_offset": "2.632_5.852",
+      "filepath": "fake/zeroshot/Recording (12)_part_005_2.632_5.852.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_005",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (12)_part_005.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_009_1.916_8.423",
+      "label": 1,
+      "onset_offset": "1.916_8.423",
+      "filepath": "fake/zeroshot/Recording (12)_part_009_1.916_8.423.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_009",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (12)_part_009.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_011_5.464_7.967",
+      "label": 1,
+      "onset_offset": "5.464_7.967",
+      "filepath": "fake/zeroshot/Recording (12)_part_011_5.464_7.967.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_011",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (12)_part_011.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_012_4.004_5.89",
+      "label": 1,
+      "onset_offset": "4.004_5.89",
+      "filepath": "fake/zeroshot/Recording (12)_part_012_4.004_5.89.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_012",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (12)_part_012.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_016_3.811_5.874",
+      "label": 1,
+      "onset_offset": "3.811_5.874",
+      "filepath": "fake/zeroshot/Recording (12)_part_016_3.811_5.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_016.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_016",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (12)_part_016.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_016.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_019_6.729_8.284",
+      "label": 1,
+      "onset_offset": "6.729_8.284",
+      "filepath": "fake/zeroshot/Recording (12)_part_019_6.729_8.284.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_019.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_019",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (12)_part_019.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_019.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_020_4.169_8.469",
+      "label": 1,
+      "onset_offset": "4.169_8.469",
+      "filepath": "fake/zeroshot/Recording (12)_part_020_4.169_8.469.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_020",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (12)_part_020.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_022_0.385_6.943",
+      "label": 1,
+      "onset_offset": "0.385_6.943",
+      "filepath": "fake/zeroshot/Recording (12)_part_022_0.385_6.943.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (12)_part_022",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (12)_part_022.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (12)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_001_4.936_6.556",
+      "label": 1,
+      "onset_offset": "4.936_6.556",
+      "filepath": "fake/zeroshot/Recording (13)_part_001_4.936_6.556.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_001.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_001",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_001.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_001.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_002_0.174_4.961",
+      "label": 1,
+      "onset_offset": "0.174_4.961",
+      "filepath": "fake/zeroshot/Recording (13)_part_002_0.174_4.961.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_002",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_002.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_005_0.975_9.845",
+      "label": 1,
+      "onset_offset": "0.975_9.845",
+      "filepath": "fake/zeroshot/Recording (13)_part_005_0.975_9.845.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_005",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_005.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_010_0.422_9.867",
+      "label": 1,
+      "onset_offset": "0.422_9.867",
+      "filepath": "fake/zeroshot/Recording (13)_part_010_0.422_9.867.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_010",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_010.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_011_1.089_2.988",
+      "label": 1,
+      "onset_offset": "1.089_2.988",
+      "filepath": "fake/zeroshot/Recording (13)_part_011_1.089_2.988.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_011",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_011.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_013_5.868_9.717",
+      "label": 1,
+      "onset_offset": "5.868_9.717",
+      "filepath": "fake/zeroshot/Recording (13)_part_013_5.868_9.717.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_013.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_013",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_013.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_013.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_014_2.703_6.874",
+      "label": 1,
+      "onset_offset": "2.703_6.874",
+      "filepath": "fake/zeroshot/Recording (13)_part_014_2.703_6.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_014",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_014.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_021_1.456_4.543",
+      "label": 1,
+      "onset_offset": "1.456_4.543",
+      "filepath": "fake/zeroshot/Recording (13)_part_021_1.456_4.543.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_021",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_021.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_022_0.281_2.399",
+      "label": 1,
+      "onset_offset": "0.281_2.399",
+      "filepath": "fake/zeroshot/Recording (13)_part_022_0.281_2.399.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_022",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_022.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_023_3.099_9.318",
+      "label": 1,
+      "onset_offset": "3.099_9.318",
+      "filepath": "fake/zeroshot/Recording (13)_part_023_3.099_9.318.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_023",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_023.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_025_0.867_9.271",
+      "label": 1,
+      "onset_offset": "0.867_9.271",
+      "filepath": "fake/zeroshot/Recording (13)_part_025_0.867_9.271.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_025.wav"
+    },
+    {
+      "audio_id": "Recording (13)_part_025",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (13)_part_025.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (13)_part_025.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_009_7.375_9.91",
+      "label": 1,
+      "onset_offset": "7.375_9.91",
+      "filepath": "fake/zeroshot/Recording (20)_part_009_7.375_9.91.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_009",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (20)_part_009.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_013_2.632_5.852",
+      "label": 1,
+      "onset_offset": "2.632_5.852",
+      "filepath": "fake/zeroshot/Recording (20)_part_013_2.632_5.852.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_013.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_013",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (20)_part_013.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_013.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_014_1.916_8.423",
+      "label": 1,
+      "onset_offset": "1.916_8.423",
+      "filepath": "fake/zeroshot/Recording (20)_part_014_1.916_8.423.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_014",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (20)_part_014.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_015_5.464_7.967",
+      "label": 1,
+      "onset_offset": "5.464_7.967",
+      "filepath": "fake/zeroshot/Recording (20)_part_015_5.464_7.967.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_015.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_015",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (20)_part_015.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_015.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_021_4.004_5.89",
+      "label": 1,
+      "onset_offset": "4.004_5.89",
+      "filepath": "fake/zeroshot/Recording (20)_part_021_4.004_5.89.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_021",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (20)_part_021.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_022_3.811_5.874",
+      "label": 1,
+      "onset_offset": "3.811_5.874",
+      "filepath": "fake/zeroshot/Recording (20)_part_022_3.811_5.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_022",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (20)_part_022.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_023_6.729_8.284",
+      "label": 1,
+      "onset_offset": "6.729_8.284",
+      "filepath": "fake/zeroshot/Recording (20)_part_023_6.729_8.284.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (20)_part_023",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (20)_part_023.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (20)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_004_4.169_8.469",
+      "label": 1,
+      "onset_offset": "4.169_8.469",
+      "filepath": "fake/zeroshot/Recording (21)_part_004_4.169_8.469.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_004.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_004",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_004.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_004.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_006_0.385_6.943",
+      "label": 1,
+      "onset_offset": "0.385_6.943",
+      "filepath": "fake/zeroshot/Recording (21)_part_006_0.385_6.943.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_006",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_006.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_007_4.936_6.556",
+      "label": 1,
+      "onset_offset": "4.936_6.556",
+      "filepath": "fake/zeroshot/Recording (21)_part_007_4.936_6.556.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_007.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_007",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_007.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_007.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_008_0.174_4.961",
+      "label": 1,
+      "onset_offset": "0.174_4.961",
+      "filepath": "fake/zeroshot/Recording (21)_part_008_0.174_4.961.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_008",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_008.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_009_0.975_9.845",
+      "label": 1,
+      "onset_offset": "0.975_9.845",
+      "filepath": "fake/zeroshot/Recording (21)_part_009_0.975_9.845.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_009",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_009.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_009.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_010_0.422_9.867",
+      "label": 1,
+      "onset_offset": "0.422_9.867",
+      "filepath": "fake/zeroshot/Recording (21)_part_010_0.422_9.867.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_010",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_010.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_011_1.089_2.988",
+      "label": 1,
+      "onset_offset": "1.089_2.988",
+      "filepath": "fake/zeroshot/Recording (21)_part_011_1.089_2.988.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_011",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_011.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_012_5.868_9.717",
+      "label": 1,
+      "onset_offset": "5.868_9.717",
+      "filepath": "fake/zeroshot/Recording (21)_part_012_5.868_9.717.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_012",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_012.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_015_2.703_6.874",
+      "label": 1,
+      "onset_offset": "2.703_6.874",
+      "filepath": "fake/zeroshot/Recording (21)_part_015_2.703_6.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_015.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_015",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_015.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_015.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_020_1.456_4.543",
+      "label": 1,
+      "onset_offset": "1.456_4.543",
+      "filepath": "fake/zeroshot/Recording (21)_part_020_1.456_4.543.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_020",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_020.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_022_0.281_2.399",
+      "label": 1,
+      "onset_offset": "0.281_2.399",
+      "filepath": "fake/zeroshot/Recording (21)_part_022_0.281_2.399.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_022",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_022.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_024_3.099_9.318",
+      "label": 1,
+      "onset_offset": "3.099_9.318",
+      "filepath": "fake/zeroshot/Recording (21)_part_024_3.099_9.318.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_024",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_024.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_028_0.867_9.271",
+      "label": 1,
+      "onset_offset": "0.867_9.271",
+      "filepath": "fake/zeroshot/Recording (21)_part_028_0.867_9.271.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_028.wav"
+    },
+    {
+      "audio_id": "Recording (21)_part_028",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (21)_part_028.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (21)_part_028.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_003_7.375_9.91",
+      "label": 1,
+      "onset_offset": "7.375_9.91",
+      "filepath": "fake/zeroshot/Recording (3)_part_003_7.375_9.91.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_003",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_003.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_007_2.632_5.852",
+      "label": 1,
+      "onset_offset": "2.632_5.852",
+      "filepath": "fake/zeroshot/Recording (3)_part_007_2.632_5.852.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_007.wav"
+    },
+    {
+      "audio_id": "Recording (3)_part_007",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (3)_part_007.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (3)_part_007.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_024_1.916_8.423",
+      "label": 1,
+      "onset_offset": "1.916_8.423",
+      "filepath": "fake/zeroshot/Recording (7)_part_024_1.916_8.423.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_024",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (7)_part_024.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_027_5.464_7.967",
+      "label": 1,
+      "onset_offset": "5.464_7.967",
+      "filepath": "fake/zeroshot/Recording (7)_part_027_5.464_7.967.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_027.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_027",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (7)_part_027.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_027.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_028_4.004_5.89",
+      "label": 1,
+      "onset_offset": "4.004_5.89",
+      "filepath": "fake/zeroshot/Recording (7)_part_028_4.004_5.89.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_028.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_028",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (7)_part_028.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_028.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_034_3.811_5.874",
+      "label": 1,
+      "onset_offset": "3.811_5.874",
+      "filepath": "fake/zeroshot/Recording (7)_part_034_3.811_5.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_034.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_034",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (7)_part_034.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_034.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_036_6.729_8.284",
+      "label": 1,
+      "onset_offset": "6.729_8.284",
+      "filepath": "fake/zeroshot/Recording (7)_part_036_6.729_8.284.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_036.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_036",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (7)_part_036.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_036.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_037_4.169_8.469",
+      "label": 1,
+      "onset_offset": "4.169_8.469",
+      "filepath": "fake/zeroshot/Recording (7)_part_037_4.169_8.469.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_037.wav"
+    },
+    {
+      "audio_id": "Recording (7)_part_037",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (7)_part_037.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (7)_part_037.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_002_0.385_6.943",
+      "label": 1,
+      "onset_offset": "0.385_6.943",
+      "filepath": "fake/zeroshot/Recording (8)_part_002_0.385_6.943.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_002",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (8)_part_002.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_005_4.936_6.556",
+      "label": 1,
+      "onset_offset": "4.936_6.556",
+      "filepath": "fake/zeroshot/Recording (8)_part_005_4.936_6.556.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_005",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (8)_part_005.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_008_0.174_4.961",
+      "label": 1,
+      "onset_offset": "0.174_4.961",
+      "filepath": "fake/zeroshot/Recording (8)_part_008_0.174_4.961.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_008",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (8)_part_008.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_011_0.975_9.845",
+      "label": 1,
+      "onset_offset": "0.975_9.845",
+      "filepath": "fake/zeroshot/Recording (8)_part_011_0.975_9.845.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_011",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (8)_part_011.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_011.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_013_0.422_9.867",
+      "label": 1,
+      "onset_offset": "0.422_9.867",
+      "filepath": "fake/zeroshot/Recording (8)_part_013_0.422_9.867.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_013.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_013",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (8)_part_013.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_013.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_017_1.089_2.988",
+      "label": 1,
+      "onset_offset": "1.089_2.988",
+      "filepath": "fake/zeroshot/Recording (8)_part_017_1.089_2.988.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_017",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (8)_part_017.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_022_5.868_9.717",
+      "label": 1,
+      "onset_offset": "5.868_9.717",
+      "filepath": "fake/zeroshot/Recording (8)_part_022_5.868_9.717.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_022",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (8)_part_022.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_025_2.703_6.874",
+      "label": 1,
+      "onset_offset": "2.703_6.874",
+      "filepath": "fake/zeroshot/Recording (8)_part_025_2.703_6.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_025.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_025",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (8)_part_025.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_025.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_034_1.456_4.543",
+      "label": 1,
+      "onset_offset": "1.456_4.543",
+      "filepath": "fake/zeroshot/Recording (8)_part_034_1.456_4.543.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_034.wav"
+    },
+    {
+      "audio_id": "Recording (8)_part_034",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (8)_part_034.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (8)_part_034.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_003_0.281_2.399",
+      "label": 1,
+      "onset_offset": "0.281_2.399",
+      "filepath": "fake/zeroshot/Recording (9)_part_003_0.281_2.399.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_003",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (9)_part_003.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_008_3.099_9.318",
+      "label": 1,
+      "onset_offset": "3.099_9.318",
+      "filepath": "fake/zeroshot/Recording (9)_part_008_3.099_9.318.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_008",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (9)_part_008.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_008.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_015_0.867_9.271",
+      "label": 1,
+      "onset_offset": "0.867_9.271",
+      "filepath": "fake/zeroshot/Recording (9)_part_015_0.867_9.271.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_015.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_015",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (9)_part_015.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_015.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_017_7.375_9.91",
+      "label": 1,
+      "onset_offset": "7.375_9.91",
+      "filepath": "fake/zeroshot/Recording (9)_part_017_7.375_9.91.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_017",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (9)_part_017.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_020_2.632_5.852",
+      "label": 1,
+      "onset_offset": "2.632_5.852",
+      "filepath": "fake/zeroshot/Recording (9)_part_020_2.632_5.852.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_020",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (9)_part_020.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_021_1.916_8.423",
+      "label": 1,
+      "onset_offset": "1.916_8.423",
+      "filepath": "fake/zeroshot/Recording (9)_part_021_1.916_8.423.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_021",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (9)_part_021.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_023_5.464_7.967",
+      "label": 1,
+      "onset_offset": "5.464_7.967",
+      "filepath": "fake/zeroshot/Recording (9)_part_023_5.464_7.967.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_023",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (9)_part_023.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_024_4.004_5.89",
+      "label": 1,
+      "onset_offset": "4.004_5.89",
+      "filepath": "fake/zeroshot/Recording (9)_part_024_4.004_5.89.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_024",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (9)_part_024.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_024.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_029_3.811_5.874",
+      "label": 1,
+      "onset_offset": "3.811_5.874",
+      "filepath": "fake/zeroshot/Recording (9)_part_029_3.811_5.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_029.wav"
+    },
+    {
+      "audio_id": "Recording (9)_part_029",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (9)_part_029.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (9)_part_029.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_017_6.729_8.284",
+      "label": 1,
+      "onset_offset": "6.729_8.284",
+      "filepath": "fake/zeroshot/Recording (16)_part_017_6.729_8.284.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_017",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (16)_part_017.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_018_4.169_8.469",
+      "label": 1,
+      "onset_offset": "4.169_8.469",
+      "filepath": "fake/zeroshot/Recording (16)_part_018_4.169_8.469.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_018.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_018",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (16)_part_018.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_018.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_022_0.385_6.943",
+      "label": 1,
+      "onset_offset": "0.385_6.943",
+      "filepath": "fake/zeroshot/Recording (16)_part_022_0.385_6.943.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_022",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (16)_part_022.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_023_4.936_6.556",
+      "label": 1,
+      "onset_offset": "4.936_6.556",
+      "filepath": "fake/zeroshot/Recording (16)_part_023_4.936_6.556.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_023",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (16)_part_023.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_023.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_028_0.174_4.961",
+      "label": 1,
+      "onset_offset": "0.174_4.961",
+      "filepath": "fake/zeroshot/Recording (16)_part_028_0.174_4.961.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_028.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_028",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (16)_part_028.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_028.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_032_0.975_9.845",
+      "label": 1,
+      "onset_offset": "0.975_9.845",
+      "filepath": "fake/zeroshot/Recording (16)_part_032_0.975_9.845.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_032.wav"
+    },
+    {
+      "audio_id": "Recording (16)_part_032",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (16)_part_032.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (16)_part_032.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_001_0.422_9.867",
+      "label": 1,
+      "onset_offset": "0.422_9.867",
+      "filepath": "fake/zeroshot/Recording (17)_part_001_0.422_9.867.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_001.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_001",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_001.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_001.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_002_1.089_2.988",
+      "label": 1,
+      "onset_offset": "1.089_2.988",
+      "filepath": "fake/zeroshot/Recording (17)_part_002_1.089_2.988.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_002",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_002.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_002.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_003_5.868_9.717",
+      "label": 1,
+      "onset_offset": "5.868_9.717",
+      "filepath": "fake/zeroshot/Recording (17)_part_003_5.868_9.717.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_003",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_003.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_003.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_005_2.703_6.874",
+      "label": 1,
+      "onset_offset": "2.703_6.874",
+      "filepath": "fake/zeroshot/Recording (17)_part_005_2.703_6.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_005",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_005.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_006_1.456_4.543",
+      "label": 1,
+      "onset_offset": "1.456_4.543",
+      "filepath": "fake/zeroshot/Recording (17)_part_006_1.456_4.543.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_006",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_006.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_007_0.281_2.399",
+      "label": 1,
+      "onset_offset": "0.281_2.399",
+      "filepath": "fake/zeroshot/Recording (17)_part_007_0.281_2.399.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_007.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_007",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_007.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_007.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_010_3.099_9.318",
+      "label": 1,
+      "onset_offset": "3.099_9.318",
+      "filepath": "fake/zeroshot/Recording (17)_part_010_3.099_9.318.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_010",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_010.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_010.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_014_0.867_9.271",
+      "label": 1,
+      "onset_offset": "0.867_9.271",
+      "filepath": "fake/zeroshot/Recording (17)_part_014_0.867_9.271.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_014",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_014.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_016_7.375_9.91",
+      "label": 1,
+      "onset_offset": "7.375_9.91",
+      "filepath": "fake/zeroshot/Recording (17)_part_016_7.375_9.91.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_016.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_016",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_016.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_016.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_017_2.632_5.852",
+      "label": 1,
+      "onset_offset": "2.632_5.852",
+      "filepath": "fake/zeroshot/Recording (17)_part_017_2.632_5.852.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_017",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_017.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_019_1.916_8.423",
+      "label": 1,
+      "onset_offset": "1.916_8.423",
+      "filepath": "fake/zeroshot/Recording (17)_part_019_1.916_8.423.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_019.wav"
+    },
+    {
+      "audio_id": "Recording (17)_part_019",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (17)_part_019.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (17)_part_019.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_012_5.464_7.967",
+      "label": 1,
+      "onset_offset": "5.464_7.967",
+      "filepath": "fake/zeroshot/Recording (4)_part_012_5.464_7.967.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_012",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (4)_part_012.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_012.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_017_4.004_5.89",
+      "label": 1,
+      "onset_offset": "4.004_5.89",
+      "filepath": "fake/zeroshot/Recording (4)_part_017_4.004_5.89.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_017",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (4)_part_017.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_017.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_018_3.811_5.874",
+      "label": 1,
+      "onset_offset": "3.811_5.874",
+      "filepath": "fake/zeroshot/Recording (4)_part_018_3.811_5.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_018.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_018",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (4)_part_018.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_018.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_020_6.729_8.284",
+      "label": 1,
+      "onset_offset": "6.729_8.284",
+      "filepath": "fake/zeroshot/Recording (4)_part_020_6.729_8.284.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_020",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (4)_part_020.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_030_4.169_8.469",
+      "label": 1,
+      "onset_offset": "4.169_8.469",
+      "filepath": "fake/zeroshot/Recording (4)_part_030_4.169_8.469.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_030",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (4)_part_030.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_030.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_034_0.385_6.943",
+      "label": 1,
+      "onset_offset": "0.385_6.943",
+      "filepath": "fake/zeroshot/Recording (4)_part_034_0.385_6.943.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_034.wav"
+    },
+    {
+      "audio_id": "Recording (4)_part_034",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (4)_part_034.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (4)_part_034.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_005_4.936_6.556",
+      "label": 1,
+      "onset_offset": "4.936_6.556",
+      "filepath": "fake/zeroshot/Recording (5)_part_005_4.936_6.556.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_005",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (5)_part_005.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_005.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_006_0.174_4.961",
+      "label": 1,
+      "onset_offset": "0.174_4.961",
+      "filepath": "fake/zeroshot/Recording (5)_part_006_0.174_4.961.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_006",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (5)_part_006.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_006.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_014_0.975_9.845",
+      "label": 1,
+      "onset_offset": "0.975_9.845",
+      "filepath": "fake/zeroshot/Recording (5)_part_014_0.975_9.845.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_014",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (5)_part_014.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_014.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_018_0.422_9.867",
+      "label": 1,
+      "onset_offset": "0.422_9.867",
+      "filepath": "fake/zeroshot/Recording (5)_part_018_0.422_9.867.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_018.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_018",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (5)_part_018.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_018.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_020_1.089_2.988",
+      "label": 1,
+      "onset_offset": "1.089_2.988",
+      "filepath": "fake/zeroshot/Recording (5)_part_020_1.089_2.988.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_020",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (5)_part_020.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_020.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_021_5.868_9.717",
+      "label": 1,
+      "onset_offset": "5.868_9.717",
+      "filepath": "fake/zeroshot/Recording (5)_part_021_5.868_9.717.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_021",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (5)_part_021.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_021.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_022_2.703_6.874",
+      "label": 1,
+      "onset_offset": "2.703_6.874",
+      "filepath": "fake/zeroshot/Recording (5)_part_022_2.703_6.874.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_022",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (5)_part_022.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_022.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_029_1.456_4.543",
+      "label": 1,
+      "onset_offset": "1.456_4.543",
+      "filepath": "fake/zeroshot/Recording (5)_part_029_1.456_4.543.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_029.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_029",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (5)_part_029.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_029.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_031_0.281_2.399",
+      "label": 1,
+      "onset_offset": "0.281_2.399",
+      "filepath": "fake/zeroshot/Recording (5)_part_031_0.281_2.399.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_031.wav"
+    },
+    {
+      "audio_id": "Recording (5)_part_031",
+      "label": 0,
+      "onset_offset": "0_0",
+      "filepath": "fake/zeroshot/Recording (5)_part_031.wav",
+      "caption": "a person is giving a speech",
+      "original_file": "Recording (5)_part_031.wav"
+    }
+  ]
+}

@@ -1,0 +1,754 @@
+======================================================================
+ZEROSHOT METADATA UPDATE SCRIPT
+Mode: DRY RUN (read-only)
+======================================================================
+
+[1] Loading new zeroshot.json...
+    Found 486 entries in new zeroshot.json
+    Found 243 fake entries in new zeroshot.json
+
+[2] Loading existing JSONs...
+    train.json: 1318 entries
+    test_zeroshot.json: 71 entries
+
+[3] Scanning for matching fake entries to update:
+
+    Found 243 entries to update
+    📝 train.json: Recording (1)_part_003
+        onset: 0.094_6.349 -> 6.302_7.804
+        file: Recording (1)_part_003_0.094_6.349.wav -> Recording (1)_part_003_6.302_7.804.wav
+    📝 train.json: Recording (1)_part_004
+        onset: 5.741_8.037 -> 0.199_9.33
+        file: Recording (1)_part_004_5.741_8.037.wav -> Recording (1)_part_004_0.199_9.33.wav
+    📝 train.json: Recording (1)_part_005
+        onset: 1.071_8.906 -> 2.501_9.693
+        file: Recording (1)_part_005_1.071_8.906.wav -> Recording (1)_part_005_2.501_9.693.wav
+    📝 train.json: Recording (1)_part_008
+        onset: 1.791_3.315 -> 5.608_8.843
+        file: Recording (1)_part_008_1.791_3.315.wav -> Recording (1)_part_008_5.608_8.843.wav
+    📝 train.json: Recording (1)_part_010
+        onset: 7.058_8.599 -> 0.049_7.679
+        file: Recording (1)_part_010_7.058_8.599.wav -> Recording (1)_part_010_0.049_7.679.wav
+    📝 test_zeroshot.json: Recording (1)_part_014
+        onset: 4.419_5.044 -> 3.079_6.617
+        file: Recording (1)_part_014_4.419_5.044.wav -> Recording (1)_part_014_3.079_6.617.wav
+    📝 train.json: Recording (1)_part_018
+        onset: 0.942_9.483 -> 4.005_9.721
+        file: Recording (1)_part_018_0.942_9.483.wav -> Recording (1)_part_018_4.005_9.721.wav
+    📝 train.json: Recording (1)_part_024
+        onset: 1.474_7.709 -> 3.132_9.62
+        file: Recording (1)_part_024_1.474_7.709.wav -> Recording (1)_part_024_3.132_9.62.wav
+    📝 train.json: Recording (1)_part_025
+        onset: 0.239_8.187 -> 2.413_5.303
+        file: Recording (1)_part_025_0.239_8.187.wav -> Recording (1)_part_025_2.413_5.303.wav
+    📝 train.json: Recording (1)_part_030
+        onset: 4.533_8.629 -> 6.252_6.8
+        file: Recording (1)_part_030_4.533_8.629.wav -> Recording (1)_part_030_6.252_6.8.wav
+    📝 test_zeroshot.json: Recording (1)_part_031
+        onset: 7.824_9.604 -> 3.058_5.05
+        file: Recording (1)_part_031_7.824_9.604.wav -> Recording (1)_part_031_3.058_5.05.wav
+    📝 train.json: Recording (1)_part_032
+        onset: 0.354_5.731 -> 1.131_7.287
+        file: Recording (1)_part_032_0.354_5.731.wav -> Recording (1)_part_032_1.131_7.287.wav
+    📝 train.json: Recording (1)_part_035
+        onset: 4.539_8.573 -> 5.325_9.69
+        file: Recording (1)_part_035_4.539_8.573.wav -> Recording (1)_part_035_5.325_9.69.wav
+    📝 train.json: Recording (1)_part_036
+        onset: 0.979_7.304 -> 0.689_5.324
+        file: Recording (1)_part_036_0.979_7.304.wav -> Recording (1)_part_036_0.689_5.324.wav
+    📝 train.json: Recording (1)_part_044
+        onset: 1.528_8.826 -> 0.886_1.864
+        file: Recording (1)_part_044_1.528_8.826.wav -> Recording (1)_part_044_0.886_1.864.wav
+    📝 train.json: Recording (1)_part_048
+        onset: 8.554_9.598 -> 0.339_0.96
+        file: Recording (1)_part_048_8.554_9.598.wav -> Recording (1)_part_048_0.339_0.96.wav
+    📝 test_zeroshot.json: Recording (1)_part_049
+        onset: 5.523_6.676 -> 6.338_7.507
+        file: Recording (1)_part_049_5.523_6.676.wav -> Recording (1)_part_049_6.338_7.507.wav
+    📝 train.json: Recording (1)_part_050
+        onset: 2.931_9.982 -> 1.728_2.287
+        file: Recording (1)_part_050_2.931_9.982.wav -> Recording (1)_part_050_1.728_2.287.wav
+    📝 train.json: Recording (1)_part_053
+        onset: 0.34_9.449 -> 0.563_5.566
+        file: Recording (1)_part_053_0.34_9.449.wav -> Recording (1)_part_053_0.563_5.566.wav
+    📝 train.json: Recording (10)_part_002
+        onset: 0.692_8.755 -> 0.459_4.735
+        file: Recording (10)_part_002_0.692_8.755.wav -> Recording (10)_part_002_0.459_4.735.wav
+    📝 train.json: Recording (10)_part_008
+        onset: 0.155_6.993 -> 8.338_9.078
+        file: Recording (10)_part_008_0.155_6.993.wav -> Recording (10)_part_008_8.338_9.078.wav
+    📝 train.json: Recording (10)_part_014
+        onset: 3.497_4.473 -> 8.295_9.619
+        file: Recording (10)_part_014_3.497_4.473.wav -> Recording (10)_part_014_8.295_9.619.wav
+    📝 train.json: Recording (10)_part_019
+        onset: 0.618_6.389 -> 2.006_6.647
+        file: Recording (10)_part_019_0.618_6.389.wav -> Recording (10)_part_019_2.006_6.647.wav
+    📝 train.json: Recording (10)_part_021
+        onset: 5.058_9.161 -> 0.916_2.091
+        file: Recording (10)_part_021_5.058_9.161.wav -> Recording (10)_part_021_0.916_2.091.wav
+    📝 train.json: Recording (10)_part_024
+        onset: 2.495_8.021 -> 0.209_8.531
+        file: Recording (10)_part_024_2.495_8.021.wav -> Recording (10)_part_024_0.209_8.531.wav
+    📝 train.json: Recording (10)_part_027
+        onset: 1.968_9.992 -> 0.525_7.047
+        file: Recording (10)_part_027_1.968_9.992.wav -> Recording (10)_part_027_0.525_7.047.wav
+    📝 train.json: Recording (10)_part_031
+        onset: 0.328_1.193 -> 0.981_5.864
+        file: Recording (10)_part_031_0.328_1.193.wav -> Recording (10)_part_031_0.981_5.864.wav
+    📝 train.json: Recording (19)_part_008
+        onset: 0.448_9.891 -> 3.836_4.362
+        file: Recording (19)_part_008_0.448_9.891.wav -> Recording (19)_part_008_3.836_4.362.wav
+    📝 train.json: Recording (19)_part_010
+        onset: 0.349_5.245 -> 2.387_6.955
+        file: Recording (19)_part_010_0.349_5.245.wav -> Recording (19)_part_010_2.387_6.955.wav
+    📝 train.json: Recording (19)_part_020
+        onset: 5.505_7.332 -> 1.471_6.614
+        file: Recording (19)_part_020_5.505_7.332.wav -> Recording (19)_part_020_1.471_6.614.wav
+    📝 train.json: Recording (19)_part_022
+        onset: 5.112_9.713 -> 0.817_9.365
+        file: Recording (19)_part_022_5.112_9.713.wav -> Recording (19)_part_022_0.817_9.365.wav
+    📝 train.json: Recording (19)_part_024
+        onset: 3.696_5.964 -> 0.851_7.276
+        file: Recording (19)_part_024_3.696_5.964.wav -> Recording (19)_part_024_0.851_7.276.wav
+    📝 train.json: Recording (19)_part_030
+        onset: 2.144_3.648 -> 5.728_9.948
+        file: Recording (19)_part_030_2.144_3.648.wav -> Recording (19)_part_030_5.728_9.948.wav
+    📝 train.json: Recording (19)_part_031
+        onset: 1.678_9.621 -> 1.955_7.668
+        file: Recording (19)_part_031_1.678_9.621.wav -> Recording (19)_part_031_1.955_7.668.wav
+    📝 train.json: Recording (2)_part_001
+        onset: 1.822_9.665 -> 0.261_8.057
+        file: Recording (2)_part_001_1.822_9.665.wav -> Recording (2)_part_001_0.261_8.057.wav
+    📝 train.json: Recording (2)_part_003
+        onset: 0.661_9.465 -> 2.415_7.765
+        file: Recording (2)_part_003_0.661_9.465.wav -> Recording (2)_part_003_2.415_7.765.wav
+    📝 train.json: Recording (2)_part_004
+        onset: 1.54_9.227 -> 0.352_9.584
+        file: Recording (2)_part_004_1.54_9.227.wav -> Recording (2)_part_004_0.352_9.584.wav
+    📝 train.json: Recording (2)_part_005
+        onset: 3.573_9.483 -> 2.051_8.839
+        file: Recording (2)_part_005_3.573_9.483.wav -> Recording (2)_part_005_2.051_8.839.wav
+    📝 train.json: Recording (2)_part_007
+        onset: 1.328_7.531 -> 6.236_7.533
+        file: Recording (2)_part_007_1.328_7.531.wav -> Recording (2)_part_007_6.236_7.533.wav
+    📝 train.json: Recording (2)_part_011
+        onset: 4.635_9.33 -> 2.167_7.934
+        file: Recording (2)_part_011_4.635_9.33.wav -> Recording (2)_part_011_2.167_7.934.wav
+    📝 test_zeroshot.json: Recording (2)_part_012
+        onset: 0.339_4.16 -> 1.696_9.65
+        file: Recording (2)_part_012_0.339_4.16.wav -> Recording (2)_part_012_1.696_9.65.wav
+    📝 test_zeroshot.json: Recording (2)_part_020
+        onset: 0.511_8.595 -> 0.027_4.133
+        file: Recording (2)_part_020_0.511_8.595.wav -> Recording (2)_part_020_0.027_4.133.wav
+    📝 train.json: Recording (2)_part_025
+        onset: 0.169_1.508 -> 6.818_9.679
+        file: Recording (2)_part_025_0.169_1.508.wav -> Recording (2)_part_025_6.818_9.679.wav
+    📝 train.json: Recording (2)_part_028
+        onset: 2.792_8.241 -> 0.357_8.211
+        file: Recording (2)_part_028_2.792_8.241.wav -> Recording (2)_part_028_0.357_8.211.wav
+    📝 train.json: Recording (2)_part_029
+        onset: 5.315_9.087 -> 1.564_9.324
+        file: Recording (2)_part_029_5.315_9.087.wav -> Recording (2)_part_029_1.564_9.324.wav
+    📝 train.json: Recording (2)_part_030
+        onset: 6.242_9.759 -> 3.514_5.594
+        file: Recording (2)_part_030_6.242_9.759.wav -> Recording (2)_part_030_3.514_5.594.wav
+    📝 train.json: Recording (2)_part_031
+        onset: 2.952_6.49 -> 7.532_8.625
+        file: Recording (2)_part_031_2.952_6.49.wav -> Recording (2)_part_031_7.532_8.625.wav
+    📝 train.json: Recording (2)_part_032
+        onset: 0.542_7.915 -> 2.829_9.912
+        file: Recording (2)_part_032_0.542_7.915.wav -> Recording (2)_part_032_2.829_9.912.wav
+    📝 train.json: Recording (2)_part_033
+        onset: 0.055_7.889 -> 0.466_9.583
+        file: Recording (2)_part_033_0.055_7.889.wav -> Recording (2)_part_033_0.466_9.583.wav
+    📝 train.json: Recording (2)_part_037
+        onset: 0.797_8.331 -> 0.91_3.975
+        file: Recording (2)_part_037_0.797_8.331.wav -> Recording (2)_part_037_0.91_3.975.wav
+    📝 test_zeroshot.json: Recording (2)_part_039
+        onset: 3.494_7.765 -> 2.916_9.897
+        file: Recording (2)_part_039_3.494_7.765.wav -> Recording (2)_part_039_2.916_9.897.wav
+    📝 train.json: Recording (2)_part_040
+        onset: 0.39_5.996 -> 5.86_9.617
+        file: Recording (2)_part_040_0.39_5.996.wav -> Recording (2)_part_040_5.86_9.617.wav
+    📝 test_zeroshot.json: Recording (2)_part_042
+        onset: 0.865_8.768 -> 3.914_8.86
+        file: Recording (2)_part_042_0.865_8.768.wav -> Recording (2)_part_042_3.914_8.86.wav
+    📝 train.json: Recording (2)_part_043
+        onset: 2.618_9.944 -> 0.451_7.348
+        file: Recording (2)_part_043_2.618_9.944.wav -> Recording (2)_part_043_0.451_7.348.wav
+    📝 train.json: Recording (20)_part_002
+        onset: 4.104_6.158 -> 1.085_5.553
+        file: Recording (20)_part_002_4.104_6.158.wav -> Recording (20)_part_002_1.085_5.553.wav
+    📝 train.json: Recording (1)_part_039
+        onset: 3.465_8.061 -> 2.252_9.33
+        file: Recording (1)_part_039_3.465_8.061.wav -> Recording (1)_part_039_2.252_9.33.wav
+    📝 train.json: Recording (10)_part_033
+        onset: 0.45_5.87 -> 4.163_6.442
+        file: Recording (10)_part_033_0.45_5.87.wav -> Recording (10)_part_033_4.163_6.442.wav
+    📝 train.json: Recording (13)_part_026
+        onset: 0.119_8.328 -> 3.751_6.79
+        file: Recording (13)_part_026_0.119_8.328.wav -> Recording (13)_part_026_3.751_6.79.wav
+    📝 train.json: Recording (15)_part_009
+        onset: 0.847_4.984 -> 0.903_6.213
+        file: Recording (15)_part_009_0.847_4.984.wav -> Recording (15)_part_009_0.903_6.213.wav
+    📝 train.json: Recording (16)_part_015
+        onset: 6.944_8.778 -> 2.585_9.776
+        file: Recording (16)_part_015_6.944_8.778.wav -> Recording (16)_part_015_2.585_9.776.wav
+    📝 train.json: Recording (17)_part_020
+        onset: 6.59_7.454 -> 2.108_4.122
+        file: Recording (17)_part_020_6.59_7.454.wav -> Recording (17)_part_020_2.108_4.122.wav
+    📝 train.json: Recording (19)_part_006
+        onset: 1.216_6.412 -> 2.69_8.977
+        file: Recording (19)_part_006_1.216_6.412.wav -> Recording (19)_part_006_2.69_8.977.wav
+    📝 train.json: Recording (2)_part_014
+        onset: 1.509_9.944 -> 0.141_9.486
+        file: Recording (2)_part_014_1.509_9.944.wav -> Recording (2)_part_014_0.141_9.486.wav
+    📝 train.json: Recording (20)_part_003
+        onset: 4.029_7.448 -> 3.977_8.767
+        file: Recording (20)_part_003_4.029_7.448.wav -> Recording (20)_part_003_3.977_8.767.wav
+    📝 train.json: Recording (3)_part_009
+        onset: 3.275_4.673 -> 0.226_8.273
+        file: Recording (3)_part_009_3.275_4.673.wav -> Recording (3)_part_009_0.226_8.273.wav
+    📝 train.json: Recording (4)_part_011
+        onset: 2.585_9.776 -> 0.652_9.217
+        file: Recording (4)_part_011_2.585_9.776.wav -> Recording (4)_part_011_0.652_9.217.wav
+    📝 train.json: Recording (5)_part_035
+        onset: 0.335_8.776 -> 1.051_3.291
+        file: Recording (5)_part_035_0.335_8.776.wav -> Recording (5)_part_035_1.051_3.291.wav
+    📝 train.json: Recording (7)_part_019
+        onset: 3.811_5.874 -> 0.649_9.958
+        file: Recording (7)_part_019_3.811_5.874.wav -> Recording (7)_part_019_0.649_9.958.wav
+    📝 train.json: Recording (3)_part_010
+        onset: 3.398_9.054 -> 1.144_5.308
+        file: Recording (3)_part_010_3.398_9.054.wav -> Recording (3)_part_010_1.144_5.308.wav
+    📝 train.json: Recording (3)_part_011
+        onset: 4.459_6.181 -> 4.149_8.857
+        file: Recording (3)_part_011_4.459_6.181.wav -> Recording (3)_part_011_4.149_8.857.wav
+    📝 train.json: Recording (3)_part_013
+        onset: 1.49_9.831 -> 0.355_3.689
+        file: Recording (3)_part_013_1.49_9.831.wav -> Recording (3)_part_013_0.355_3.689.wav
+    📝 train.json: Recording (3)_part_018
+        onset: 0.578_5.317 -> 1.692_8.817
+        file: Recording (3)_part_018_0.578_5.317.wav -> Recording (3)_part_018_1.692_8.817.wav
+    📝 train.json: Recording (3)_part_023
+        onset: 0.91_3.975 -> 0.875_8.797
+        file: Recording (3)_part_023_0.91_3.975.wav -> Recording (3)_part_023_0.875_8.797.wav
+    📝 train.json: Recording (3)_part_024
+        onset: 2.916_9.897 -> 0.001_5.291
+        file: Recording (3)_part_024_2.916_9.897.wav -> Recording (3)_part_024_0.001_5.291.wav
+    📝 train.json: Recording (3)_part_025
+        onset: 5.86_9.617 -> 4.798_6.522
+        file: Recording (3)_part_025_5.86_9.617.wav -> Recording (3)_part_025_4.798_6.522.wav
+    📝 train.json: Recording (3)_part_030
+        onset: 3.914_8.86 -> 0.335_8.776
+        file: Recording (3)_part_030_3.914_8.86.wav -> Recording (3)_part_030_0.335_8.776.wav
+    📝 test_zeroshot.json: Recording (3)_part_033
+        onset: 0.451_7.348 -> 1.874_6.493
+        file: Recording (3)_part_033_0.451_7.348.wav -> Recording (3)_part_033_1.874_6.493.wav
+    📝 train.json: Recording (3)_part_037
+        onset: 1.085_5.553 -> 2.113_8.704
+        file: Recording (3)_part_037_1.085_5.553.wav -> Recording (3)_part_037_2.113_8.704.wav
+    📝 train.json: Recording (3)_part_038
+        onset: 2.252_9.33 -> 3.441_8.5
+        file: Recording (3)_part_038_2.252_9.33.wav -> Recording (3)_part_038_3.441_8.5.wav
+    📝 train.json: Recording (3)_part_046
+        onset: 4.163_6.442 -> 0.212_5.062
+        file: Recording (3)_part_046_4.163_6.442.wav -> Recording (3)_part_046_0.212_5.062.wav
+    📝 train.json: Recording (4)_part_007
+        onset: 3.751_6.79 -> 5.559_6.624
+        file: Recording (4)_part_007_3.751_6.79.wav -> Recording (4)_part_007_5.559_6.624.wav
+    📝 train.json: Recording (4)_part_009
+        onset: 0.903_6.213 -> 1.211_6.525
+        file: Recording (4)_part_009_0.903_6.213.wav -> Recording (4)_part_009_1.211_6.525.wav
+    📝 train.json: Recording (5)_part_036
+        onset: 1.874_6.493 -> 0.281_2.399
+        file: Recording (5)_part_036_1.874_6.493.wav -> Recording (5)_part_036_0.281_2.399.wav
+    📝 train.json: Recording (6)_part_005
+        onset: 2.113_8.704 -> 3.099_9.318
+        file: Recording (6)_part_005_2.113_8.704.wav -> Recording (6)_part_005_3.099_9.318.wav
+    📝 train.json: Recording (6)_part_006
+        onset: 3.441_8.5 -> 0.867_9.271
+        file: Recording (6)_part_006_3.441_8.5.wav -> Recording (6)_part_006_0.867_9.271.wav
+    📝 train.json: Recording (6)_part_008
+        onset: 0.212_5.062 -> 7.375_9.91
+        file: Recording (6)_part_008_0.212_5.062.wav -> Recording (6)_part_008_7.375_9.91.wav
+    📝 test_zeroshot.json: Recording (6)_part_010
+        onset: 5.559_6.624 -> 2.632_5.852
+        file: Recording (6)_part_010_5.559_6.624.wav -> Recording (6)_part_010_2.632_5.852.wav
+    📝 train.json: Recording (6)_part_012
+        onset: 1.211_6.525 -> 1.916_8.423
+        file: Recording (6)_part_012_1.211_6.525.wav -> Recording (6)_part_012_1.916_8.423.wav
+    📝 train.json: Recording (6)_part_016
+        onset: 0.281_2.399 -> 5.464_7.967
+        file: Recording (6)_part_016_0.281_2.399.wav -> Recording (6)_part_016_5.464_7.967.wav
+    📝 train.json: Recording (6)_part_017
+        onset: 3.099_9.318 -> 4.004_5.89
+        file: Recording (6)_part_017_3.099_9.318.wav -> Recording (6)_part_017_4.004_5.89.wav
+    📝 train.json: Recording (6)_part_027
+        onset: 0.867_9.271 -> 3.811_5.874
+        file: Recording (6)_part_027_0.867_9.271.wav -> Recording (6)_part_027_3.811_5.874.wav
+    📝 train.json: Recording (6)_part_029
+        onset: 7.375_9.91 -> 6.729_8.284
+        file: Recording (6)_part_029_7.375_9.91.wav -> Recording (6)_part_029_6.729_8.284.wav
+    📝 train.json: Recording (6)_part_033
+        onset: 2.632_5.852 -> 4.169_8.469
+        file: Recording (6)_part_033_2.632_5.852.wav -> Recording (6)_part_033_4.169_8.469.wav
+    📝 train.json: Recording (7)_part_008
+        onset: 1.916_8.423 -> 0.385_6.943
+        file: Recording (7)_part_008_1.916_8.423.wav -> Recording (7)_part_008_0.385_6.943.wav
+    📝 train.json: Recording (7)_part_016
+        onset: 5.464_7.967 -> 4.936_6.556
+        file: Recording (7)_part_016_5.464_7.967.wav -> Recording (7)_part_016_4.936_6.556.wav
+    📝 train.json: Recording (7)_part_017
+        onset: 4.004_5.89 -> 0.174_4.961
+        file: Recording (7)_part_017_4.004_5.89.wav -> Recording (7)_part_017_0.174_4.961.wav
+    📝 test_zeroshot.json: Recording (13)_part_028
+        onset: 2.442_6.671 -> 0.975_9.845
+        file: Recording (13)_part_028_2.442_6.671.wav -> Recording (13)_part_028_0.975_9.845.wav
+    📝 train.json: Recording (13)_part_031
+        onset: 5.735_8.122 -> 0.422_9.867
+        file: Recording (13)_part_031_5.735_8.122.wav -> Recording (13)_part_031_0.422_9.867.wav
+    📝 train.json: Recording (14)_part_004
+        onset: 1.932_7.266 -> 1.089_2.988
+        file: Recording (14)_part_004_1.932_7.266.wav -> Recording (14)_part_004_1.089_2.988.wav
+    📝 train.json: Recording (14)_part_006
+        onset: 0.533_6.491 -> 5.868_9.717
+        file: Recording (14)_part_006_0.533_6.491.wav -> Recording (14)_part_006_5.868_9.717.wav
+    📝 train.json: Recording (14)_part_009
+        onset: 0.757_8.456 -> 2.703_6.874
+        file: Recording (14)_part_009_0.757_8.456.wav -> Recording (14)_part_009_2.703_6.874.wav
+    📝 train.json: Recording (14)_part_010
+        onset: 2.055_4.311 -> 1.456_4.543
+        file: Recording (14)_part_010_2.055_4.311.wav -> Recording (14)_part_010_1.456_4.543.wav
+    📝 train.json: Recording (14)_part_012
+        onset: 1.697_9.073 -> 0.281_2.399
+        file: Recording (14)_part_012_1.697_9.073.wav -> Recording (14)_part_012_0.281_2.399.wav
+    📝 train.json: Recording (14)_part_014
+        onset: 1.029_5.213 -> 3.099_9.318
+        file: Recording (14)_part_014_1.029_5.213.wav -> Recording (14)_part_014_3.099_9.318.wav
+    📝 train.json: Recording (14)_part_020
+        onset: 0.047_5.462 -> 0.867_9.271
+        file: Recording (14)_part_020_0.047_5.462.wav -> Recording (14)_part_020_0.867_9.271.wav
+    📝 train.json: Recording (14)_part_024
+        onset: 1.033_5.146 -> 7.375_9.91
+        file: Recording (14)_part_024_1.033_5.146.wav -> Recording (14)_part_024_7.375_9.91.wav
+    📝 train.json: Recording (14)_part_026
+        onset: 5.876_7.864 -> 2.632_5.852
+        file: Recording (14)_part_026_5.876_7.864.wav -> Recording (14)_part_026_2.632_5.852.wav
+    📝 train.json: Recording (15)_part_002
+        onset: 2.825_8.394 -> 1.916_8.423
+        file: Recording (15)_part_002_2.825_8.394.wav -> Recording (15)_part_002_1.916_8.423.wav
+    📝 train.json: Recording (15)_part_007
+        onset: 6.193_6.797 -> 5.464_7.967
+        file: Recording (15)_part_007_6.193_6.797.wav -> Recording (15)_part_007_5.464_7.967.wav
+    📝 train.json: Recording (15)_part_011
+        onset: 6.047_6.727 -> 4.004_5.89
+        file: Recording (15)_part_011_6.047_6.727.wav -> Recording (15)_part_011_4.004_5.89.wav
+    📝 train.json: Recording (15)_part_012
+        onset: 3.099_7.702 -> 3.811_5.874
+        file: Recording (15)_part_012_3.099_7.702.wav -> Recording (15)_part_012_3.811_5.874.wav
+    📝 train.json: Recording (15)_part_018
+        onset: 3.262_5.004 -> 6.729_8.284
+        file: Recording (15)_part_018_3.262_5.004.wav -> Recording (15)_part_018_6.729_8.284.wav
+    📝 train.json: Recording (15)_part_021
+        onset: 0.63_7.595 -> 4.169_8.469
+        file: Recording (15)_part_021_0.63_7.595.wav -> Recording (15)_part_021_4.169_8.469.wav
+    📝 train.json: Recording (15)_part_022
+        onset: 0.504_9.773 -> 0.385_6.943
+        file: Recording (15)_part_022_0.504_9.773.wav -> Recording (15)_part_022_0.385_6.943.wav
+    📝 train.json: Recording (15)_part_023
+        onset: 1.251_8.072 -> 4.936_6.556
+        file: Recording (15)_part_023_1.251_8.072.wav -> Recording (15)_part_023_4.936_6.556.wav
+    📝 train.json: Recording (15)_part_025
+        onset: 1.834_8.56 -> 0.174_4.961
+        file: Recording (15)_part_025_1.834_8.56.wav -> Recording (15)_part_025_0.174_4.961.wav
+    📝 train.json: Recording (15)_part_026
+        onset: 6.516_9.617 -> 0.975_9.845
+        file: Recording (15)_part_026_6.516_9.617.wav -> Recording (15)_part_026_0.975_9.845.wav
+    📝 test_zeroshot.json: Recording (15)_part_028
+        onset: 0.027_9.418 -> 0.422_9.867
+        file: Recording (15)_part_028_0.027_9.418.wav -> Recording (15)_part_028_0.422_9.867.wav
+    📝 train.json: Recording (15)_part_030
+        onset: 5.726_8.022 -> 1.089_2.988
+        file: Recording (15)_part_030_5.726_8.022.wav -> Recording (15)_part_030_1.089_2.988.wav
+    📝 train.json: Recording (15)_part_033
+        onset: 0.506_9.479 -> 5.868_9.717
+        file: Recording (15)_part_033_0.506_9.479.wav -> Recording (15)_part_033_5.868_9.717.wav
+    📝 train.json: Recording (16)_part_002
+        onset: 2.08_9.505 -> 2.703_6.874
+        file: Recording (16)_part_002_2.08_9.505.wav -> Recording (16)_part_002_2.703_6.874.wav
+    📝 train.json: Recording (16)_part_003
+        onset: 0.187_3.212 -> 1.456_4.543
+        file: Recording (16)_part_003_0.187_3.212.wav -> Recording (16)_part_003_1.456_4.543.wav
+    📝 train.json: Recording (16)_part_008
+        onset: 2.833_6.704 -> 0.281_2.399
+        file: Recording (16)_part_008_2.833_6.704.wav -> Recording (16)_part_008_0.281_2.399.wav
+    📝 train.json: Recording (17)_part_021
+        onset: 2.558_3.382 -> 3.099_9.318
+        file: Recording (17)_part_021_2.558_3.382.wav -> Recording (17)_part_021_3.099_9.318.wav
+    📝 train.json: Recording (17)_part_022
+        onset: 2.902_6.382 -> 0.867_9.271
+        file: Recording (17)_part_022_2.902_6.382.wav -> Recording (17)_part_022_0.867_9.271.wav
+    📝 test_zeroshot.json: Recording (17)_part_024
+        onset: 4.225_5.988 -> 7.375_9.91
+        file: Recording (17)_part_024_4.225_5.988.wav -> Recording (17)_part_024_7.375_9.91.wav
+    📝 test_zeroshot.json: Recording (17)_part_026
+        onset: 1.226_9.543 -> 2.632_5.852
+        file: Recording (17)_part_026_1.226_9.543.wav -> Recording (17)_part_026_2.632_5.852.wav
+    📝 train.json: Recording (17)_part_027
+        onset: 1.052_5.411 -> 1.916_8.423
+        file: Recording (17)_part_027_1.052_5.411.wav -> Recording (17)_part_027_1.916_8.423.wav
+    📝 train.json: Recording (17)_part_030
+        onset: 4.404_8.232 -> 5.464_7.967
+        file: Recording (17)_part_030_4.404_8.232.wav -> Recording (17)_part_030_5.464_7.967.wav
+    📝 train.json: Recording (18)_part_006
+        onset: 0.059_8.966 -> 4.004_5.89
+        file: Recording (18)_part_006_0.059_8.966.wav -> Recording (18)_part_006_4.004_5.89.wav
+    📝 test_zeroshot.json: Recording (18)_part_009
+        onset: 3.864_9.147 -> 3.811_5.874
+        file: Recording (18)_part_009_3.864_9.147.wav -> Recording (18)_part_009_3.811_5.874.wav
+    📝 train.json: Recording (18)_part_011
+        onset: 0.579_8.123 -> 6.729_8.284
+        file: Recording (18)_part_011_0.579_8.123.wav -> Recording (18)_part_011_6.729_8.284.wav
+    📝 train.json: Recording (18)_part_019
+        onset: 4.424_9.275 -> 4.169_8.469
+        file: Recording (18)_part_019_4.424_9.275.wav -> Recording (18)_part_019_4.169_8.469.wav
+    📝 train.json: Recording (18)_part_020
+        onset: 1.134_6.238 -> 0.385_6.943
+        file: Recording (18)_part_020_1.134_6.238.wav -> Recording (18)_part_020_0.385_6.943.wav
+    📝 train.json: Recording (18)_part_023
+        onset: 3.064_9.677 -> 4.936_6.556
+        file: Recording (18)_part_023_3.064_9.677.wav -> Recording (18)_part_023_4.936_6.556.wav
+    📝 train.json: Recording (18)_part_024
+        onset: 1.691_7.197 -> 0.174_4.961
+        file: Recording (18)_part_024_1.691_7.197.wav -> Recording (18)_part_024_0.174_4.961.wav
+    📝 train.json: Recording (18)_part_026
+        onset: 3.54_4.585 -> 0.975_9.845
+        file: Recording (18)_part_026_3.54_4.585.wav -> Recording (18)_part_026_0.975_9.845.wav
+    📝 train.json: Recording (19)_part_005
+        onset: 0.372_3.166 -> 0.422_9.867
+        file: Recording (19)_part_005_0.372_3.166.wav -> Recording (19)_part_005_0.422_9.867.wav
+    📝 train.json: Recording (11)_part_003
+        onset: 1.594_9.178 -> 1.089_2.988
+        file: Recording (11)_part_003_1.594_9.178.wav -> Recording (11)_part_003_1.089_2.988.wav
+    📝 train.json: Recording (11)_part_010
+        onset: 2.066_9.786 -> 5.868_9.717
+        file: Recording (11)_part_010_2.066_9.786.wav -> Recording (11)_part_010_5.868_9.717.wav
+    📝 train.json: Recording (11)_part_013
+        onset: 0.876_8.593 -> 2.703_6.874
+        file: Recording (11)_part_013_0.876_8.593.wav -> Recording (11)_part_013_2.703_6.874.wav
+    📝 train.json: Recording (11)_part_016
+        onset: 1.009_8.705 -> 1.456_4.543
+        file: Recording (11)_part_016_1.009_8.705.wav -> Recording (11)_part_016_1.456_4.543.wav
+    📝 train.json: Recording (11)_part_017
+        onset: 1.458_8.136 -> 0.281_2.399
+        file: Recording (11)_part_017_1.458_8.136.wav -> Recording (11)_part_017_0.281_2.399.wav
+    📝 test_zeroshot.json: Recording (11)_part_031
+        onset: 0.663_5.25 -> 3.099_9.318
+        file: Recording (11)_part_031_0.663_5.25.wav -> Recording (11)_part_031_3.099_9.318.wav
+    📝 train.json: Recording (11)_part_032
+        onset: 6.711_9.994 -> 0.867_9.271
+        file: Recording (11)_part_032_6.711_9.994.wav -> Recording (11)_part_032_0.867_9.271.wav
+    📝 train.json: Recording (11)_part_033
+        onset: 0.779_9.364 -> 7.375_9.91
+        file: Recording (11)_part_033_0.779_9.364.wav -> Recording (11)_part_033_7.375_9.91.wav
+    📝 train.json: Recording (12)_part_005
+        onset: 0.055_3.344 -> 2.632_5.852
+        file: Recording (12)_part_005_0.055_3.344.wav -> Recording (12)_part_005_2.632_5.852.wav
+    📝 train.json: Recording (12)_part_009
+        onset: 4.517_8.035 -> 1.916_8.423
+        file: Recording (12)_part_009_4.517_8.035.wav -> Recording (12)_part_009_1.916_8.423.wav
+    📝 test_zeroshot.json: Recording (12)_part_011
+        onset: 4.71_6.284 -> 5.464_7.967
+        file: Recording (12)_part_011_4.71_6.284.wav -> Recording (12)_part_011_5.464_7.967.wav
+    📝 train.json: Recording (12)_part_012
+        onset: 3.668_9.883 -> 4.004_5.89
+        file: Recording (12)_part_012_3.668_9.883.wav -> Recording (12)_part_012_4.004_5.89.wav
+    📝 train.json: Recording (12)_part_016
+        onset: 2.971_4.567 -> 3.811_5.874
+        file: Recording (12)_part_016_2.971_4.567.wav -> Recording (12)_part_016_3.811_5.874.wav
+    📝 train.json: Recording (12)_part_019
+        onset: 0.768_9.979 -> 6.729_8.284
+        file: Recording (12)_part_019_0.768_9.979.wav -> Recording (12)_part_019_6.729_8.284.wav
+    📝 test_zeroshot.json: Recording (12)_part_020
+        onset: 1.782_7.995 -> 4.169_8.469
+        file: Recording (12)_part_020_1.782_7.995.wav -> Recording (12)_part_020_4.169_8.469.wav
+    📝 train.json: Recording (12)_part_022
+        onset: 0.916_9.392 -> 0.385_6.943
+        file: Recording (12)_part_022_0.916_9.392.wav -> Recording (12)_part_022_0.385_6.943.wav
+    📝 test_zeroshot.json: Recording (13)_part_001
+        onset: 0.281_8.242 -> 4.936_6.556
+        file: Recording (13)_part_001_0.281_8.242.wav -> Recording (13)_part_001_4.936_6.556.wav
+    📝 train.json: Recording (13)_part_002
+        onset: 0.493_8.798 -> 0.174_4.961
+        file: Recording (13)_part_002_0.493_8.798.wav -> Recording (13)_part_002_0.174_4.961.wav
+    📝 train.json: Recording (13)_part_005
+        onset: 0.286_9.194 -> 0.975_9.845
+        file: Recording (13)_part_005_0.286_9.194.wav -> Recording (13)_part_005_0.975_9.845.wav
+    📝 train.json: Recording (13)_part_010
+        onset: 2.145_6.257 -> 0.422_9.867
+        file: Recording (13)_part_010_2.145_6.257.wav -> Recording (13)_part_010_0.422_9.867.wav
+    📝 train.json: Recording (13)_part_011
+        onset: 2.833_8.186 -> 1.089_2.988
+        file: Recording (13)_part_011_2.833_8.186.wav -> Recording (13)_part_011_1.089_2.988.wav
+    📝 train.json: Recording (13)_part_013
+        onset: 0.567_8.697 -> 5.868_9.717
+        file: Recording (13)_part_013_0.567_8.697.wav -> Recording (13)_part_013_5.868_9.717.wav
+    📝 train.json: Recording (13)_part_014
+        onset: 0.437_4.587 -> 2.703_6.874
+        file: Recording (13)_part_014_0.437_4.587.wav -> Recording (13)_part_014_2.703_6.874.wav
+    📝 train.json: Recording (13)_part_021
+        onset: 0.92_8.237 -> 1.456_4.543
+        file: Recording (13)_part_021_0.92_8.237.wav -> Recording (13)_part_021_1.456_4.543.wav
+    📝 train.json: Recording (13)_part_022
+        onset: 3.649_4.911 -> 0.281_2.399
+        file: Recording (13)_part_022_3.649_4.911.wav -> Recording (13)_part_022_0.281_2.399.wav
+    📝 train.json: Recording (13)_part_023
+        onset: 0.79_7.037 -> 3.099_9.318
+        file: Recording (13)_part_023_0.79_7.037.wav -> Recording (13)_part_023_3.099_9.318.wav
+    📝 train.json: Recording (13)_part_025
+        onset: 1.187_8.797 -> 0.867_9.271
+        file: Recording (13)_part_025_1.187_8.797.wav -> Recording (13)_part_025_0.867_9.271.wav
+    📝 train.json: Recording (20)_part_009
+        onset: 5.652_8.324 -> 7.375_9.91
+        file: Recording (20)_part_009_5.652_8.324.wav -> Recording (20)_part_009_7.375_9.91.wav
+    📝 train.json: Recording (20)_part_013
+        onset: 0.069_9.533 -> 2.632_5.852
+        file: Recording (20)_part_013_0.069_9.533.wav -> Recording (20)_part_013_2.632_5.852.wav
+    📝 train.json: Recording (20)_part_014
+        onset: 0.932_8.014 -> 1.916_8.423
+        file: Recording (20)_part_014_0.932_8.014.wav -> Recording (20)_part_014_1.916_8.423.wav
+    📝 train.json: Recording (20)_part_015
+        onset: 3.185_5.63 -> 5.464_7.967
+        file: Recording (20)_part_015_3.185_5.63.wav -> Recording (20)_part_015_5.464_7.967.wav
+    📝 train.json: Recording (20)_part_021
+        onset: 6.503_8.71 -> 4.004_5.89
+        file: Recording (20)_part_021_6.503_8.71.wav -> Recording (20)_part_021_4.004_5.89.wav
+    📝 train.json: Recording (20)_part_022
+        onset: 0.409_9.563 -> 3.811_5.874
+        file: Recording (20)_part_022_0.409_9.563.wav -> Recording (20)_part_022_3.811_5.874.wav
+    📝 train.json: Recording (20)_part_023
+        onset: 1.943_8.575 -> 6.729_8.284
+        file: Recording (20)_part_023_1.943_8.575.wav -> Recording (20)_part_023_6.729_8.284.wav
+    📝 train.json: Recording (21)_part_004
+        onset: 7.27_9.791 -> 4.169_8.469
+        file: Recording (21)_part_004_7.27_9.791.wav -> Recording (21)_part_004_4.169_8.469.wav
+    📝 train.json: Recording (21)_part_006
+        onset: 5.095_7.528 -> 0.385_6.943
+        file: Recording (21)_part_006_5.095_7.528.wav -> Recording (21)_part_006_0.385_6.943.wav
+    📝 train.json: Recording (21)_part_007
+        onset: 2.73_4.416 -> 4.936_6.556
+        file: Recording (21)_part_007_2.73_4.416.wav -> Recording (21)_part_007_4.936_6.556.wav
+    📝 train.json: Recording (21)_part_008
+        onset: 4.178_9.628 -> 0.174_4.961
+        file: Recording (21)_part_008_4.178_9.628.wav -> Recording (21)_part_008_0.174_4.961.wav
+    📝 train.json: Recording (21)_part_009
+        onset: 0.339_9.593 -> 0.975_9.845
+        file: Recording (21)_part_009_0.339_9.593.wav -> Recording (21)_part_009_0.975_9.845.wav
+    📝 train.json: Recording (21)_part_010
+        onset: 0.232_9.319 -> 0.422_9.867
+        file: Recording (21)_part_010_0.232_9.319.wav -> Recording (21)_part_010_0.422_9.867.wav
+    📝 train.json: Recording (21)_part_011
+        onset: 1.361_6.316 -> 1.089_2.988
+        file: Recording (21)_part_011_1.361_6.316.wav -> Recording (21)_part_011_1.089_2.988.wav
+    📝 test_zeroshot.json: Recording (21)_part_012
+        onset: 0.023_9.189 -> 5.868_9.717
+        file: Recording (21)_part_012_0.023_9.189.wav -> Recording (21)_part_012_5.868_9.717.wav
+    📝 train.json: Recording (21)_part_015
+        onset: 5.097_9.548 -> 2.703_6.874
+        file: Recording (21)_part_015_5.097_9.548.wav -> Recording (21)_part_015_2.703_6.874.wav
+    📝 train.json: Recording (21)_part_020
+        onset: 0.656_8.518 -> 1.456_4.543
+        file: Recording (21)_part_020_0.656_8.518.wav -> Recording (21)_part_020_1.456_4.543.wav
+    📝 train.json: Recording (21)_part_022
+        onset: 0.684_8.164 -> 0.281_2.399
+        file: Recording (21)_part_022_0.684_8.164.wav -> Recording (21)_part_022_0.281_2.399.wav
+    📝 train.json: Recording (21)_part_024
+        onset: 0.775_6.98 -> 3.099_9.318
+        file: Recording (21)_part_024_0.775_6.98.wav -> Recording (21)_part_024_3.099_9.318.wav
+    📝 test_zeroshot.json: Recording (21)_part_028
+        onset: 1.075_8.387 -> 0.867_9.271
+        file: Recording (21)_part_028_1.075_8.387.wav -> Recording (21)_part_028_0.867_9.271.wav
+    📝 train.json: Recording (3)_part_003
+        onset: 4.01_7.652 -> 7.375_9.91
+        file: Recording (3)_part_003_4.01_7.652.wav -> Recording (3)_part_003_7.375_9.91.wav
+    📝 train.json: Recording (3)_part_007
+        onset: 2.577_9.4 -> 2.632_5.852
+        file: Recording (3)_part_007_2.577_9.4.wav -> Recording (3)_part_007_2.632_5.852.wav
+    📝 train.json: Recording (7)_part_024
+        onset: 6.729_8.284 -> 1.916_8.423
+        file: Recording (7)_part_024_6.729_8.284.wav -> Recording (7)_part_024_1.916_8.423.wav
+    📝 train.json: Recording (7)_part_027
+        onset: 4.169_8.469 -> 5.464_7.967
+        file: Recording (7)_part_027_4.169_8.469.wav -> Recording (7)_part_027_5.464_7.967.wav
+    📝 train.json: Recording (7)_part_028
+        onset: 0.385_6.943 -> 4.004_5.89
+        file: Recording (7)_part_028_0.385_6.943.wav -> Recording (7)_part_028_4.004_5.89.wav
+    📝 train.json: Recording (7)_part_034
+        onset: 4.936_6.556 -> 3.811_5.874
+        file: Recording (7)_part_034_4.936_6.556.wav -> Recording (7)_part_034_3.811_5.874.wav
+    📝 train.json: Recording (7)_part_036
+        onset: 0.174_4.961 -> 6.729_8.284
+        file: Recording (7)_part_036_0.174_4.961.wav -> Recording (7)_part_036_6.729_8.284.wav
+    📝 train.json: Recording (7)_part_037
+        onset: 0.975_9.845 -> 4.169_8.469
+        file: Recording (7)_part_037_0.975_9.845.wav -> Recording (7)_part_037_4.169_8.469.wav
+    📝 train.json: Recording (8)_part_002
+        onset: 0.422_9.867 -> 0.385_6.943
+        file: Recording (8)_part_002_0.422_9.867.wav -> Recording (8)_part_002_0.385_6.943.wav
+    📝 train.json: Recording (8)_part_005
+        onset: 1.089_2.988 -> 4.936_6.556
+        file: Recording (8)_part_005_1.089_2.988.wav -> Recording (8)_part_005_4.936_6.556.wav
+    📝 train.json: Recording (8)_part_008
+        onset: 5.868_9.717 -> 0.174_4.961
+        file: Recording (8)_part_008_5.868_9.717.wav -> Recording (8)_part_008_0.174_4.961.wav
+    📝 train.json: Recording (8)_part_011
+        onset: 2.703_6.874 -> 0.975_9.845
+        file: Recording (8)_part_011_2.703_6.874.wav -> Recording (8)_part_011_0.975_9.845.wav
+    📝 train.json: Recording (8)_part_013
+        onset: 1.456_4.543 -> 0.422_9.867
+        file: Recording (8)_part_013_1.456_4.543.wav -> Recording (8)_part_013_0.422_9.867.wav
+    📝 train.json: Recording (8)_part_017
+        onset: 0.281_2.399 -> 1.089_2.988
+        file: Recording (8)_part_017_0.281_2.399.wav -> Recording (8)_part_017_1.089_2.988.wav
+    📝 train.json: Recording (8)_part_022
+        onset: 3.099_9.318 -> 5.868_9.717
+        file: Recording (8)_part_022_3.099_9.318.wav -> Recording (8)_part_022_5.868_9.717.wav
+    📝 train.json: Recording (8)_part_025
+        onset: 0.867_9.271 -> 2.703_6.874
+        file: Recording (8)_part_025_0.867_9.271.wav -> Recording (8)_part_025_2.703_6.874.wav
+    📝 train.json: Recording (8)_part_034
+        onset: 7.375_9.91 -> 1.456_4.543
+        file: Recording (8)_part_034_7.375_9.91.wav -> Recording (8)_part_034_1.456_4.543.wav
+    📝 train.json: Recording (9)_part_003
+        onset: 2.632_5.852 -> 0.281_2.399
+        file: Recording (9)_part_003_2.632_5.852.wav -> Recording (9)_part_003_0.281_2.399.wav
+    📝 train.json: Recording (9)_part_008
+        onset: 1.916_8.423 -> 3.099_9.318
+        file: Recording (9)_part_008_1.916_8.423.wav -> Recording (9)_part_008_3.099_9.318.wav
+    📝 train.json: Recording (9)_part_015
+        onset: 5.464_7.967 -> 0.867_9.271
+        file: Recording (9)_part_015_5.464_7.967.wav -> Recording (9)_part_015_0.867_9.271.wav
+    📝 train.json: Recording (9)_part_017
+        onset: 4.004_5.89 -> 7.375_9.91
+        file: Recording (9)_part_017_4.004_5.89.wav -> Recording (9)_part_017_7.375_9.91.wav
+    📝 train.json: Recording (9)_part_020
+        onset: 3.811_5.874 -> 2.632_5.852
+        file: Recording (9)_part_020_3.811_5.874.wav -> Recording (9)_part_020_2.632_5.852.wav
+    📝 train.json: Recording (9)_part_021
+        onset: 6.729_8.284 -> 1.916_8.423
+        file: Recording (9)_part_021_6.729_8.284.wav -> Recording (9)_part_021_1.916_8.423.wav
+    📝 train.json: Recording (9)_part_023
+        onset: 4.169_8.469 -> 5.464_7.967
+        file: Recording (9)_part_023_4.169_8.469.wav -> Recording (9)_part_023_5.464_7.967.wav
+    📝 train.json: Recording (9)_part_024
+        onset: 0.385_6.943 -> 4.004_5.89
+        file: Recording (9)_part_024_0.385_6.943.wav -> Recording (9)_part_024_4.004_5.89.wav
+    📝 train.json: Recording (9)_part_029
+        onset: 4.936_6.556 -> 3.811_5.874
+        file: Recording (9)_part_029_4.936_6.556.wav -> Recording (9)_part_029_3.811_5.874.wav
+    📝 train.json: Recording (16)_part_017
+        onset: 2.95_3.888 -> 6.729_8.284
+        file: Recording (16)_part_017_2.95_3.888.wav -> Recording (16)_part_017_6.729_8.284.wav
+    📝 train.json: Recording (16)_part_018
+        onset: 6.888_7.501 -> 4.169_8.469
+        file: Recording (16)_part_018_6.888_7.501.wav -> Recording (16)_part_018_4.169_8.469.wav
+    📝 train.json: Recording (16)_part_022
+        onset: 0.31_6.729 -> 0.385_6.943
+        file: Recording (16)_part_022_0.31_6.729.wav -> Recording (16)_part_022_0.385_6.943.wav
+    📝 train.json: Recording (16)_part_023
+        onset: 1.982_9.752 -> 4.936_6.556
+        file: Recording (16)_part_023_1.982_9.752.wav -> Recording (16)_part_023_4.936_6.556.wav
+    📝 test_zeroshot.json: Recording (16)_part_028
+        onset: 5.699_7.923 -> 0.174_4.961
+        file: Recording (16)_part_028_5.699_7.923.wav -> Recording (16)_part_028_0.174_4.961.wav
+    📝 train.json: Recording (16)_part_032
+        onset: 0.548_6.731 -> 0.975_9.845
+        file: Recording (16)_part_032_0.548_6.731.wav -> Recording (16)_part_032_0.975_9.845.wav
+    📝 train.json: Recording (17)_part_001
+        onset: 1.978_4.444 -> 0.422_9.867
+        file: Recording (17)_part_001_1.978_4.444.wav -> Recording (17)_part_001_0.422_9.867.wav
+    📝 train.json: Recording (17)_part_002
+        onset: 0.491_9.081 -> 1.089_2.988
+        file: Recording (17)_part_002_0.491_9.081.wav -> Recording (17)_part_002_1.089_2.988.wav
+    📝 train.json: Recording (17)_part_003
+        onset: 0.083_8.457 -> 5.868_9.717
+        file: Recording (17)_part_003_0.083_8.457.wav -> Recording (17)_part_003_5.868_9.717.wav
+    📝 train.json: Recording (17)_part_005
+        onset: 1.966_6.69 -> 2.703_6.874
+        file: Recording (17)_part_005_1.966_6.69.wav -> Recording (17)_part_005_2.703_6.874.wav
+    📝 train.json: Recording (17)_part_006
+        onset: 0.166_9.345 -> 1.456_4.543
+        file: Recording (17)_part_006_0.166_9.345.wav -> Recording (17)_part_006_1.456_4.543.wav
+    📝 test_zeroshot.json: Recording (17)_part_007
+        onset: 4.149_9.552 -> 0.281_2.399
+        file: Recording (17)_part_007_4.149_9.552.wav -> Recording (17)_part_007_0.281_2.399.wav
+    📝 train.json: Recording (17)_part_010
+        onset: 2.644_3.626 -> 3.099_9.318
+        file: Recording (17)_part_010_2.644_3.626.wav -> Recording (17)_part_010_3.099_9.318.wav
+    📝 train.json: Recording (17)_part_014
+        onset: 6.621_8.042 -> 0.867_9.271
+        file: Recording (17)_part_014_6.621_8.042.wav -> Recording (17)_part_014_0.867_9.271.wav
+    📝 train.json: Recording (17)_part_016
+        onset: 4.388_5.415 -> 7.375_9.91
+        file: Recording (17)_part_016_4.388_5.415.wav -> Recording (17)_part_016_7.375_9.91.wav
+    📝 train.json: Recording (17)_part_017
+        onset: 1.0_7.02 -> 2.632_5.852
+        file: Recording (17)_part_017_1.0_7.02.wav -> Recording (17)_part_017_2.632_5.852.wav
+    📝 train.json: Recording (17)_part_019
+        onset: 1.37_5.015 -> 1.916_8.423
+        file: Recording (17)_part_019_1.37_5.015.wav -> Recording (17)_part_019_1.916_8.423.wav
+    📝 train.json: Recording (4)_part_012
+        onset: 2.108_4.122 -> 5.464_7.967
+        file: Recording (4)_part_012_2.108_4.122.wav -> Recording (4)_part_012_5.464_7.967.wav
+    📝 train.json: Recording (4)_part_017
+        onset: 2.69_8.977 -> 4.004_5.89
+        file: Recording (4)_part_017_2.69_8.977.wav -> Recording (4)_part_017_4.004_5.89.wav
+    📝 train.json: Recording (4)_part_018
+        onset: 0.141_9.486 -> 3.811_5.874
+        file: Recording (4)_part_018_0.141_9.486.wav -> Recording (4)_part_018_3.811_5.874.wav
+    📝 train.json: Recording (4)_part_020
+        onset: 3.977_8.767 -> 6.729_8.284
+        file: Recording (4)_part_020_3.977_8.767.wav -> Recording (4)_part_020_6.729_8.284.wav
+    📝 train.json: Recording (4)_part_030
+        onset: 0.226_8.273 -> 4.169_8.469
+        file: Recording (4)_part_030_0.226_8.273.wav -> Recording (4)_part_030_4.169_8.469.wav
+    📝 train.json: Recording (4)_part_034
+        onset: 0.652_9.217 -> 0.385_6.943
+        file: Recording (4)_part_034_0.652_9.217.wav -> Recording (4)_part_034_0.385_6.943.wav
+    📝 train.json: Recording (5)_part_005
+        onset: 1.051_3.291 -> 4.936_6.556
+        file: Recording (5)_part_005_1.051_3.291.wav -> Recording (5)_part_005_4.936_6.556.wav
+    📝 train.json: Recording (5)_part_006
+        onset: 0.649_9.958 -> 0.174_4.961
+        file: Recording (5)_part_006_0.649_9.958.wav -> Recording (5)_part_006_0.174_4.961.wav
+    📝 train.json: Recording (5)_part_014
+        onset: 1.144_5.308 -> 0.975_9.845
+        file: Recording (5)_part_014_1.144_5.308.wav -> Recording (5)_part_014_0.975_9.845.wav
+    📝 train.json: Recording (5)_part_018
+        onset: 4.149_8.857 -> 0.422_9.867
+        file: Recording (5)_part_018_4.149_8.857.wav -> Recording (5)_part_018_0.422_9.867.wav
+    📝 train.json: Recording (5)_part_020
+        onset: 0.355_3.689 -> 1.089_2.988
+        file: Recording (5)_part_020_0.355_3.689.wav -> Recording (5)_part_020_1.089_2.988.wav
+    📝 train.json: Recording (5)_part_021
+        onset: 1.692_8.817 -> 5.868_9.717
+        file: Recording (5)_part_021_1.692_8.817.wav -> Recording (5)_part_021_5.868_9.717.wav
+    📝 test_zeroshot.json: Recording (5)_part_022
+        onset: 0.875_8.797 -> 2.703_6.874
+        file: Recording (5)_part_022_0.875_8.797.wav -> Recording (5)_part_022_2.703_6.874.wav
+    📝 train.json: Recording (5)_part_029
+        onset: 0.001_5.291 -> 1.456_4.543
+        file: Recording (5)_part_029_0.001_5.291.wav -> Recording (5)_part_029_1.456_4.543.wav
+    📝 train.json: Recording (5)_part_031
+        onset: 4.798_6.522 -> 0.281_2.399
+        file: Recording (5)_part_031_4.798_6.522.wav -> Recording (5)_part_031_0.281_2.399.wav
+
+======================================================================
+SUMMARY
+======================================================================
+Entries to update: 243
+Entries not found: 0
+
+🔍 DRY RUN COMPLETE. No changes were made.
+   To apply changes, set WRITE_MODE = True in the script and run again.
